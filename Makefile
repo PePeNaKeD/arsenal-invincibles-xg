@@ -9,3 +9,7 @@ setup:  ## create the virtualenv and install pinned dependencies
 
 data:  ## download every shot from StatsBomb Open Data (~4 min, ~35 MB on disk)
 	$(PY) -m xg.ingest
+
+.PHONY: eda
+eda:  ## execute the exploratory notebook in place (writes reports/figures/eda_*.png)
+	$(PY) -m jupyter nbconvert --to notebook --execute --inplace notebooks/01_eda.ipynb
