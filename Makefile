@@ -21,3 +21,7 @@ features:  ## build the model matrix (geometry, context, freeze-frame features)
 .PHONY: train
 train:  ## random search + 5-fold grouped CV + final fit (~4 min); writes reports/metrics.json
 	$(PY) -m xg.train
+
+.PHONY: explain
+explain:  ## SHAP importance, beeswarm, dependence and waterfall plots
+	$(PY) -m xg.explain
