@@ -1,0 +1,35 @@
+# --- Environments & secrets -------------------------------------------------
+.venv/
+venv/
+.env
+.env.*
+*.pem
+*.key
+.streamlit/secrets.toml
+
+# --- Data (never commit raw / bulky data) ----------------------------------
+data/raw/
+data/interim/
+data/processed/
+
+# --- Models ----------------------------------------------------------------
+models/*
+!models/.gitkeep
+!models/xg_lgbm.txt
+
+# --- Python ----------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.coverage
+htmlcov/
+
+# --- OS / editors ----------------------------------------------------------
+.DS_Store
+.idea/
+.vscode/
