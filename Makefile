@@ -13,3 +13,7 @@ data:  ## download every shot from StatsBomb Open Data (~4 min, ~35 MB on disk)
 .PHONY: eda
 eda:  ## execute the exploratory notebook in place (writes reports/figures/eda_*.png)
 	$(PY) -m jupyter nbconvert --to notebook --execute --inplace notebooks/01_eda.ipynb
+
+.PHONY: features
+features:  ## build the model matrix (geometry, context, freeze-frame features)
+	$(PY) -m xg.features
