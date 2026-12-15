@@ -25,3 +25,7 @@ train:  ## random search + 5-fold grouped CV + final fit (~4 min); writes report
 .PHONY: explain
 explain:  ## SHAP importance, beeswarm, dependence and waterfall plots
 	$(PY) -m xg.explain
+
+.PHONY: arsenal
+arsenal:  ## Invincibles analysis: player table, shot maps, cumulative xG, season simulation
+	$(PY) -m xg.arsenal

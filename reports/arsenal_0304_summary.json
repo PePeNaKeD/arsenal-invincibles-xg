@@ -1,0 +1,49 @@
+{
+  "matches": 38,
+  "record": {
+    "W": 26,
+    "D": 12
+  },
+  "points": 90,
+  "goals_for_total": 73,
+  "goals_against_total": 26,
+  "goals_for_from_shots": 69,
+  "goals_against_from_shots": 25,
+  "shots_for": 544,
+  "shots_against": 385,
+  "xg_for": 63.32289473712444,
+  "xg_against": 31.70581429451704,
+  "npxg_for": 58.139739990234375,
+  "expected_points": 73.12831270519868,
+  "p_at_least_actual_points": 0.006145795131845041,
+  "p_unbeaten": 6.647755086155562e-05,
+  "p_unbeaten_statsbomb_xg": 6.365204944481748e-05,
+  "expected_points_statsbomb_xg": 72.82740997847183,
+  "matches_with_lower_xg_than_opponent": 8,
+  "henry": {
+    "player": "Henry",
+    "shots": 194,
+    "goals": 30,
+    "xg": 25.379621505737305,
+    "np_shots": 187,
+    "np_goals": 23,
+    "npxg": 20.19646453857422,
+    "npxg_statsbomb": 18.402433395385742,
+    "np_goals_minus_xg": 2.8035354614257812,
+    "npxg_per_shot": 0.10800248384475708,
+    "p_at_least_np_goals": 0.26519363566473353
+  },
+  "pires": {
+    "player": "Pires",
+    "shots": 56,
+    "goals": 14,
+    "xg": 6.76395845413208,
+    "np_shots": 56,
+    "np_goals": 14,
+    "npxg": 6.76395845413208,
+    "npxg_statsbomb": 6.959468364715576,
+    "np_goals_minus_xg": 7.23604154586792,
+    "npxg_per_shot": 0.12078497558832169,
+    "p_at_least_np_goals": 0.002150477586059315
+  }
+}
