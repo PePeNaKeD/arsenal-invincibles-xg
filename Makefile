@@ -17,3 +17,7 @@ eda:  ## execute the exploratory notebook in place (writes reports/figures/eda_*
 .PHONY: features
 features:  ## build the model matrix (geometry, context, freeze-frame features)
 	$(PY) -m xg.features
+
+.PHONY: train
+train:  ## random search + 5-fold grouped CV + final fit (~4 min); writes reports/metrics.json
+	$(PY) -m xg.train
