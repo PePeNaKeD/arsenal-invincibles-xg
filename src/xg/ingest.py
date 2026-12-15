@@ -225,7 +225,9 @@ def ingest_season(row: Any, workers: int, force: bool = False) -> pd.DataFrame:
     matches = sb.matches(competition_id=cid, season_id=sid)
     matches = matches.assign(gender=row.competition_gender)[MATCH_COLUMNS]
     if out.exists() and not force:
-        log.info("cached  %-28s %-10s (%d matches)", row.competition_name, row.season_name, len(matches))
+        log.info(
+            "cached  %-28s %-10s (%d matches)", row.competition_name, row.season_name, len(matches)
+        )
         return matches
 
     records: list[dict] = []

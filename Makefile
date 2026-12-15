@@ -29,3 +29,13 @@ explain:  ## SHAP importance, beeswarm, dependence and waterfall plots
 .PHONY: arsenal
 arsenal:  ## Invincibles analysis: player table, shot maps, cumulative xG, season simulation
 	$(PY) -m xg.arsenal
+
+.PHONY: test lint all
+test:  ## unit tests (no network, no data needed)
+	$(PY) -m pytest
+
+lint:  ## ruff lint + format check
+	$(PY) -m ruff check .
+	$(PY) -m ruff format --check .
+
+all: data features train explain arsenal eda  ## full pipeline from scratch
