@@ -35,9 +35,10 @@ It is benchmarked against StatsBomb's own xG, explained with SHAP, and used to a
 6. [Methodology](#methodology)
 7. [Design decisions](#design-decisions)
 8. [Limitations](#limitations)
-9. [How to reproduce](#how-to-reproduce)
-10. [Project structure](#project-structure)
-11. [Credits](#credits)
+9. [Interactive app](#interactive-app)
+10. [How to reproduce](#how-to-reproduce)
+11. [Project structure](#project-structure)
+12. [Credits](#credits)
 
 ## Context
 
@@ -258,6 +259,21 @@ The main choices made during the project, and why:
   shots. Read "1 in 15,000" as an illustration, not a precise probability.
 - **A single held-out season is small** (918 shots, 84 goals), so its intervals are wide.
 
+## Interactive app
+
+A small Streamlit app ([`app.py`](app.py)) runs straight after cloning. It only needs the committed
+model and a 930-row table of the 2003-04 shots.
+
+```bash
+make app        # or: streamlit run app.py
+```
+
+- **xG calculator**: set the shot location, body part, situation, assist, previous action and the
+  defensive setup (defenders in the cone, nearest defender, keeper position). The app computes the
+  features with the project's own `build_features` and scores them with the LightGBM model.
+- **Invincibles shot explorer**: filter by team, player or match to get an interactive shot map
+  (hover for details) and goals vs xG per player.
+
 ## How to reproduce
 
 Requirements: macOS or Linux, Python 3.12, about 1 GB of free RAM, and an internet connection for the
@@ -268,7 +284,7 @@ git clone https://github.com/PePeNaKeD/arsenal-invincibles-xg.git
 cd arsenal-invincibles-xg
 make setup     # .venv + pinned dependencies from requirements.txt
 make all       # data -> features -> train -> explain -> arsenal -> eda  (~10 min)
-make test      # 29 unit tests, no network needed
+make test      # 33 tests (incl. an app smoke test), no network needed
 make lint      # ruff check + ruff format --check
 ```
 
@@ -300,12 +316,13 @@ deterministic (`random_state=42`).
 │   ├── explain.py       # SHAP global and local explanations
 │   ├── arsenal.py       # Invincibles analysis + exact Poisson-binomial season model
 │   └── plots.py         # shared matplotlib / mplsoccer style
+├── app.py               # Streamlit app: xG calculator + shot explorer
 ├── notebooks/01_eda.ipynb
-├── tests/               # pytest: features, ingestion parsing, probability helpers, metrics
+├── tests/               # pytest: features, ingestion parsing, probability helpers, metrics, app
 ├── reports/
 │   ├── figures/         # every PNG used in this README
 │   ├── metrics.json     # all model metrics
-│   └── arsenal_0304_*   # player / match tables and season summary
+│   └── arsenal_0304_*   # player / match / shot tables and season summary
 ├── models/xg_lgbm.txt   # final LightGBM model
 ├── .github/workflows/ci.yml   # ruff + pytest on every push
 ├── Makefile

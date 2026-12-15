@@ -141,6 +141,35 @@ def player_table(shots: pd.DataFrame) -> pd.DataFrame:
     return pd.DataFrame(rows).sort_values(["goals", "xg"], ascending=False).reset_index(drop=True)
 
 
+SHOT_EXPORT_COLUMNS = [
+    "match_date",
+    "home_team",
+    "away_team",
+    "team",
+    "player",
+    "minute",
+    "x",
+    "y",
+    "body_part",
+    "shot_type",
+    "play_pattern",
+    "assist_type",
+    "outcome",
+    "is_goal",
+    "is_penalty",
+    XG,
+    "statsbomb_xg",
+]
+
+
+def export_shots(season: pd.DataFrame) -> None:
+    """Small derived table (~930 rows) used by the Streamlit app."""
+    out = season[SHOT_EXPORT_COLUMNS].copy()
+    out["player"] = out["player"].map(lambda p: SHORT_NAMES.get(p, p))
+    out = out.rename(columns={XG: "xg"}).sort_values(["match_date", "minute"])
+    out.to_csv(REPORTS_DIR / "arsenal_0304_shots.csv", index=False, float_format="%.4f")
+
+
 # --- figures --------------------------------------------------------------------------------
 def plot_goals_vs_xg(table: pd.DataFrame, min_shots: int = 15):
     t = table[table["np_shots"] >= min_shots].sort_values("np_goals")
@@ -346,6 +375,7 @@ def main() -> None:
         )
     per_match = pd.DataFrame(per_match)
     per_match.to_csv(REPORTS_DIR / "arsenal_0304_matches.csv", index=False, float_format="%.3f")
+    export_shots(season)
 
     points = season_points_distribution(match_probs)
     actual_pts = int((per_match["result"] == "W").sum() * 3 + (per_match["result"] == "D").sum())

@@ -1,0 +1,930 @@
+match_date,home_team,away_team,team,player,minute,x,y,body_part,shot_type,play_pattern,assist_type,outcome,is_goal,is_penalty,xg,statsbomb_xg
+2003-08-16,Arsenal,Everton,Arsenal,Wiltord,3,91.5000,37.1000,Left Foot,Open Play,Regular Play,Pass,Off T,0,0,0.0192,0.0283
+2003-08-16,Arsenal,Everton,Everton,Mark Pembridge,4,80.7000,28.4000,Left Foot,Open Play,From Goal Kick,None,Saved,0,0,0.0030,0.0061
+2003-08-16,Arsenal,Everton,Everton,Nick Chadwick,6,111.7000,39.3000,Right Foot,Open Play,Regular Play,Cross,Saved,0,0,0.4042,0.4217
+2003-08-16,Arsenal,Everton,Everton,Mark Pembridge,6,109.8000,23.9000,Left Foot,Open Play,Regular Play,None,Blocked,0,0,0.0174,0.0189
+2003-08-16,Arsenal,Everton,Arsenal,Henry,10,92.5000,11.9000,Right Foot,Free Kick,From Free Kick,None,Off T,0,0,0.1497,0.0058
+2003-08-16,Arsenal,Everton,Everton,Thomas Gravesen,12,88.5000,54.5000,Right Foot,Open Play,Regular Play,Pass,Off T,0,0,0.0073,0.0081
+2003-08-16,Arsenal,Everton,Arsenal,Henry,15,99.0000,47.7000,Right Foot,Free Kick,From Free Kick,None,Off T,0,0,0.0987,0.0850
+2003-08-16,Arsenal,Everton,Arsenal,Touré,18,114.5000,46.0000,Head,Open Play,From Corner,Corner,Off T,0,0,0.0555,0.0842
+2003-08-16,Arsenal,Everton,Everton,Tomasz Radziński,20,101.5000,52.6000,Left Foot,Open Play,From Free Kick,None,Off T,0,0,0.0330,0.0473
+2003-08-16,Arsenal,Everton,Everton,Alan Stubbs,26,101.9000,37.9000,Right Foot,Free Kick,From Free Kick,None,Blocked,0,0,0.1279,0.1181
+2003-08-16,Arsenal,Everton,Arsenal,Pires,31,98.4000,44.7000,Right Foot,Open Play,From Throw In,Pass,Blocked,0,0,0.0544,0.0316
+2003-08-16,Arsenal,Everton,Arsenal,Henry,34,107.9000,39.7000,Right Foot,Penalty,Other,None,Goal,1,1,0.7405,0.7835
+2003-08-16,Arsenal,Everton,Arsenal,Pires,37,107.9000,37.8000,Head,Open Play,Regular Play,Pass,Off T,0,0,0.1092,0.1063
+2003-08-16,Arsenal,Everton,Everton,Tomasz Radziński,41,95.8000,48.8000,Right Foot,Open Play,From Free Kick,Pass,Blocked,0,0,0.0218,0.0356
+2003-08-16,Arsenal,Everton,Arsenal,Keown,49,115.8000,47.3000,Head,Open Play,From Corner,Corner,Blocked,0,0,0.0447,0.0757
+2003-08-16,Arsenal,Everton,Arsenal,Vieira,51,115.2000,42.6000,Head,Open Play,From Corner,Corner,Off T,0,0,0.0818,0.1323
+2003-08-16,Arsenal,Everton,Everton,Thomas Gravesen,55,97.1000,27.6000,Right Foot,Open Play,From Free Kick,Free Kick,Blocked,0,0,0.0161,0.0167
+2003-08-16,Arsenal,Everton,Everton,Tomasz Radziński,56,111.5000,54.6000,Right Foot,Open Play,From Keeper,Pass,Off T,0,0,0.0432,0.0355
+2003-08-16,Arsenal,Everton,Arsenal,Vieira,57,92.4000,30.1000,Right Foot,Open Play,From Goal Kick,Pass,Blocked,0,0,0.0099,0.0250
+2003-08-16,Arsenal,Everton,Arsenal,Henry,57,93.6000,50.2000,Right Foot,Open Play,From Goal Kick,Pass,Saved,0,0,0.0219,0.0242
+2003-08-16,Arsenal,Everton,Arsenal,Vieira,57,111.8000,33.7000,Left Foot,Open Play,From Goal Kick,None,Saved,0,0,0.3276,0.3788
+2003-08-16,Arsenal,Everton,Arsenal,Pires,57,114.4000,43.6000,Right Foot,Open Play,From Goal Kick,None,Goal,1,0,0.3860,0.3194
+2003-08-16,Arsenal,Everton,Everton,Gary Naysmith,67,109.6000,28.6000,Head,Open Play,From Free Kick,Pass,Saved,0,0,0.0156,0.0206
+2003-08-16,Arsenal,Everton,Everton,Wayne Mark Rooney,72,100.3000,37.6000,Right Foot,Free Kick,From Free Kick,None,Blocked,0,0,0.1209,0.0852
+2003-08-16,Arsenal,Everton,Everton,Steve Watson,72,112.9000,41.2000,Head,Open Play,From Free Kick,Cut Back,Off T,0,0,0.1850,0.1817
+2003-08-16,Arsenal,Everton,Arsenal,Ljungberg,75,96.7000,24.8000,Right Foot,Free Kick,From Free Kick,None,Post,0,0,0.0538,0.0409
+2003-08-16,Arsenal,Everton,Everton,Steve Watson,80,108.0000,47.8000,Head,Open Play,From Throw In,Cross,Saved,0,0,0.0100,0.0204
+2003-08-16,Arsenal,Everton,Everton,Tomasz Radziński,83,105.8000,32.7000,Right Foot,Open Play,From Corner,Pass,Goal,1,0,0.1299,0.2001
+2003-08-16,Arsenal,Everton,Everton,Joseph Phillip Yobo,88,108.5000,34.9000,Head,Open Play,From Corner,Cross,Off T,0,0,0.0456,0.0516
+2003-08-24,Middlesbrough,Arsenal,Middlesbrough,Szilárd Németh,0,113.3000,52.0000,Right Foot,Open Play,From Throw In,None,Off T,0,0,0.0801,0.1135
+2003-08-24,Middlesbrough,Arsenal,Arsenal,Ljungberg,4,104.7000,52.9000,Right Foot,Open Play,Regular Play,Pass,Saved,0,0,0.0481,0.0791
+2003-08-24,Middlesbrough,Arsenal,Arsenal,Henry,4,115.1000,37.1000,Right Foot,Open Play,From Counter,None,Goal,1,0,0.8716,0.7950
+2003-08-24,Middlesbrough,Arsenal,Arsenal,Wiltord,11,90.0000,49.2000,Right Foot,Open Play,Regular Play,Pass,Saved,0,0,0.1109,0.0832
+2003-08-24,Middlesbrough,Arsenal,Arsenal,Ljungberg,11,98.1000,52.8000,Right Foot,Open Play,From Corner,None,Off T,0,0,0.0116,0.0197
+2003-08-24,Middlesbrough,Arsenal,Arsenal,Gilberto Silva,12,105.7000,44.2000,Right Foot,Open Play,Regular Play,Cross,Goal,1,0,0.1315,0.1171
+2003-08-24,Middlesbrough,Arsenal,Arsenal,Campbell,16,112.4000,42.4000,Head,Open Play,From Corner,Corner,Off T,0,0,0.0533,0.0812
+2003-08-24,Middlesbrough,Arsenal,Arsenal,Henry,17,97.5000,54.4000,Left Foot,Open Play,From Free Kick,Pass,Saved,0,0,0.0148,0.0255
+2003-08-24,Middlesbrough,Arsenal,Arsenal,Lauren,19,103.6000,55.5000,Left Foot,Open Play,Regular Play,Pass,Blocked,0,0,0.0289,0.0323
+2003-08-24,Middlesbrough,Arsenal,Arsenal,Wiltord,21,112.0000,37.5000,Right Foot,Open Play,From Counter,Pass,Goal,1,0,0.4745,0.3426
+2003-08-24,Middlesbrough,Arsenal,Middlesbrough,Szilárd Németh,29,104.4000,22.0000,Right Foot,Open Play,From Free Kick,Pass,Off T,0,0,0.0119,0.0262
+2003-08-24,Middlesbrough,Arsenal,Arsenal,Henry,33,107.2000,51.9000,Left Foot,Open Play,From Counter,Through Ball,Saved,0,0,0.3246,0.1671
+2003-08-24,Middlesbrough,Arsenal,Middlesbrough,Szilárd Németh,34,114.2000,51.0000,Right Foot,Open Play,From Free Kick,Through Ball,Saved,0,0,0.1620,0.1433
+2003-08-24,Middlesbrough,Arsenal,Middlesbrough,George Boateng,38,83.7000,56.5000,Right Foot,Open Play,Regular Play,Pass,Off T,0,0,0.0166,0.0060
+2003-08-24,Middlesbrough,Arsenal,Arsenal,Henry,40,90.5000,42.6000,Right Foot,Open Play,Regular Play,Pass,Off T,0,0,0.0124,0.0210
+2003-08-24,Middlesbrough,Arsenal,Arsenal,Henry,42,105.3000,43.8000,Head,Open Play,Regular Play,Pass,Off T,0,0,0.0382,0.0549
+2003-08-24,Middlesbrough,Arsenal,Middlesbrough,Dorival Guidoni Júnior,44,105.6000,21.6000,Left Foot,Open Play,From Corner,None,Wayward,0,0,0.0140,0.0082
+2003-08-24,Middlesbrough,Arsenal,Arsenal,Henry,51,102.8000,55.3000,Right Foot,Open Play,From Free Kick,Pass,Saved,0,0,0.0136,0.0200
+2003-08-24,Middlesbrough,Arsenal,Middlesbrough,Oswaldo Giroldo Júnior,58,99.8000,57.6000,Left Foot,Open Play,From Throw In,Pass,Saved,0,0,0.0173,0.0213
+2003-08-24,Middlesbrough,Arsenal,Arsenal,Wiltord,59,115.4000,39.7000,Right Foot,Open Play,From Free Kick,Pass,Goal,1,0,0.8920,0.9256
+2003-08-24,Middlesbrough,Arsenal,Middlesbrough,Oswaldo Giroldo Júnior,68,66.3000,58.8000,Right Foot,Open Play,Regular Play,Pass,Off T,0,0,0.0103,0.0027
+2003-08-24,Middlesbrough,Arsenal,Middlesbrough,Oswaldo Giroldo Júnior,72,96.4000,43.4000,Left Foot,Open Play,Regular Play,None,Saved,0,0,0.0421,0.0476
+2003-08-24,Middlesbrough,Arsenal,Middlesbrough,Dorival Guidoni Júnior,73,96.2000,14.8000,Right Foot,Open Play,From Corner,Pass,Saved,0,0,0.0274,0.0066
+2003-08-27,Arsenal,Aston Villa,Arsenal,Henry,3,109.9000,28.5000,Right Foot,Open Play,From Counter,Pass,Saved,0,0,0.2133,0.1319
+2003-08-27,Arsenal,Aston Villa,Arsenal,Pires,3,105.4000,21.8000,Right Foot,Open Play,Regular Play,None,Off T,0,0,0.0279,0.0145
+2003-08-27,Arsenal,Aston Villa,Aston Villa,Lee Hendrie,9,88.4000,42.8000,Right Foot,Open Play,From Counter,Pass,Saved,0,0,0.0082,0.0215
+2003-08-27,Arsenal,Aston Villa,Arsenal,Henry,12,98.6000,32.6000,Right Foot,Open Play,Regular Play,Pass,Off T,0,0,0.3007,0.1463
+2003-08-27,Arsenal,Aston Villa,Arsenal,Ljungberg,14,101.6000,50.0000,Right Foot,Open Play,Regular Play,Pass,Post,0,0,0.0823,0.0918
+2003-08-27,Arsenal,Aston Villa,Arsenal,Wiltord,14,114.7000,38.9000,Head,Open Play,From Counter,None,Off T,0,0,0.3347,0.3743
+2003-08-27,Arsenal,Aston Villa,Aston Villa,Mark Kinsella,17,88.3000,39.5000,Right Foot,Open Play,From Goal Kick,None,Saved,0,0,0.0043,0.0161
+2003-08-27,Arsenal,Aston Villa,Arsenal,Wiltord,20,109.0000,34.7000,Head,Open Play,Regular Play,None,Saved,0,0,0.0565,0.0489
+2003-08-27,Arsenal,Aston Villa,Aston Villa,Juan Pablo Ángel Arango,24,113.2000,27.5000,Right Foot,Open Play,From Throw In,Pass,Off T,0,0,0.0858,0.0731
+2003-08-27,Arsenal,Aston Villa,Arsenal,Henry,30,104.1000,41.3000,Head,Open Play,From Free Kick,Pass,Wayward,0,0,0.0213,0.0391
+2003-08-27,Arsenal,Aston Villa,Arsenal,Pires,32,94.6000,41.2000,Right Foot,Open Play,Regular Play,Pass,Blocked,0,0,0.0415,0.0451
+2003-08-27,Arsenal,Aston Villa,Arsenal,Wiltord,33,106.8000,28.2000,Left Foot,Open Play,Regular Play,Pass,Saved Off Target,0,0,0.0602,0.0858
+2003-08-27,Arsenal,Aston Villa,Arsenal,Touré,37,86.9000,46.9000,Right Foot,Open Play,From Free Kick,Free Kick,Blocked,0,0,0.0092,0.0178
+2003-08-27,Arsenal,Aston Villa,Arsenal,Wiltord,48,102.1000,33.3000,Left Foot,Open Play,Regular Play,None,Off T,0,0,0.0472,0.0798
+2003-08-27,Arsenal,Aston Villa,Aston Villa,Juan Pablo Ángel Arango,52,107.5000,55.1000,Right Foot,Open Play,Regular Play,Pass,Blocked,0,0,0.0352,0.0496
+2003-08-27,Arsenal,Aston Villa,Aston Villa,Olof Mellberg,54,103.1000,54.9000,Right Foot,Open Play,From Corner,None,Wayward,0,0,0.0150,0.0204
+2003-08-27,Arsenal,Aston Villa,Arsenal,Campbell,56,112.6000,39.7000,Head,Open Play,From Corner,None,Goal,1,0,0.0438,0.0829
+2003-08-27,Arsenal,Aston Villa,Aston Villa,Juan Pablo Ángel Arango,61,91.1000,32.4000,Right Foot,Free Kick,From Free Kick,None,Off T,0,0,0.0848,0.0391
+2003-08-27,Arsenal,Aston Villa,Arsenal,Wiltord,64,114.8000,27.9000,Left Foot,Open Play,From Throw In,Cross,Off T,0,0,0.0208,0.0353
+2003-08-27,Arsenal,Aston Villa,Arsenal,Henry,68,98.5000,25.7000,Right Foot,Open Play,From Free Kick,None,Saved Off Target,0,0,0.0282,0.0283
+2003-08-27,Arsenal,Aston Villa,Arsenal,Bergkamp,78,103.8000,25.9000,Right Foot,Open Play,From Corner,Corner,Off T,0,0,0.0234,0.0339
+2003-08-27,Arsenal,Aston Villa,Aston Villa,Juan Pablo Ángel Arango,82,94.4000,32.5000,Right Foot,Free Kick,From Free Kick,None,Saved,0,0,0.0716,0.0505
+2003-08-27,Arsenal,Aston Villa,Arsenal,Pires,83,112.7000,42.3000,Head,Open Play,Regular Play,Through Ball,Off T,0,0,0.4477,0.2354
+2003-08-27,Arsenal,Aston Villa,Aston Villa,Ulises Hernán de la Cruz Bernardo,87,94.2000,54.1000,Left Foot,Open Play,From Free Kick,Free Kick,Off T,0,0,0.0116,0.0226
+2003-08-27,Arsenal,Aston Villa,Arsenal,Parlour,90,110.7000,45.4000,Head,Open Play,From Counter,Cross,Wayward,0,0,0.0931,0.1124
+2003-08-27,Arsenal,Aston Villa,Arsenal,Pires,90,107.6000,28.3000,Right Foot,Open Play,Regular Play,None,Saved,0,0,0.0657,0.0505
+2003-08-27,Arsenal,Aston Villa,Arsenal,Bergkamp,91,100.9000,31.9000,Left Foot,Open Play,Regular Play,Pass,Off T,0,0,0.1203,0.0686
+2003-08-27,Arsenal,Aston Villa,Arsenal,Henry,92,115.4000,26.5000,Right Foot,Open Play,From Throw In,None,Goal,1,0,0.1905,0.3314
+2003-08-31,Manchester City,Arsenal,Arsenal,Henry,17,94.8000,37.2000,Right Foot,Open Play,From Corner,Corner,Off T,0,0,0.0195,0.0204
+2003-08-31,Manchester City,Arsenal,Arsenal,Pires,20,88.7000,35.7000,Right Foot,Open Play,Regular Play,Pass,Saved,0,0,0.0089,0.0242
+2003-08-31,Manchester City,Arsenal,Manchester City,Antoine Sibierski,20,98.4000,29.6000,Left Foot,Open Play,Regular Play,Pass,Saved,0,0,0.0174,0.0442
+2003-08-31,Manchester City,Arsenal,Manchester City,Nicolas Anelka,23,109.9000,61.7000,Right Foot,Open Play,Regular Play,None,Blocked,0,0,0.0244,0.0059
+2003-08-31,Manchester City,Arsenal,Manchester City,Shaun Wright-Phillips,26,87.9000,53.6000,Right Foot,Open Play,From Free Kick,None,Off T,0,0,0.0052,0.0072
+2003-08-31,Manchester City,Arsenal,Manchester City,Nicolas Anelka,27,107.7000,37.3000,Other,Open Play,From Throw In,Cross,Blocked,0,0,0.0362,0.0307
+2003-08-31,Manchester City,Arsenal,Manchester City,Nicolas Anelka,30,100.2000,29.0000,Right Foot,Open Play,Regular Play,Pass,Off T,0,0,0.0487,0.0530
+2003-08-31,Manchester City,Arsenal,Manchester City,Michael Tarnat,33,103.0000,67.6000,Left Foot,Free Kick,From Free Kick,None,Blocked,0,0,0.0612,0.0070
+2003-08-31,Manchester City,Arsenal,Manchester City,Antoine Sibierski,34,101.4000,28.2000,Left Foot,Open Play,From Free Kick,Pass,Saved,0,0,0.0370,0.0403
+2003-08-31,Manchester City,Arsenal,Manchester City,Nicolas Anelka,37,102.0000,53.3000,Right Foot,Open Play,From Counter,Pass,Saved,0,0,0.0535,0.0547
+2003-08-31,Manchester City,Arsenal,Arsenal,Ljungberg,39,107.4000,55.4000,Right Foot,Open Play,Regular Play,None,Saved,0,0,0.0357,0.0540
+2003-08-31,Manchester City,Arsenal,Arsenal,Wiltord,40,101.5000,24.9000,Right Foot,Open Play,From Corner,Corner,Wayward,0,0,0.0104,0.0191
+2003-08-31,Manchester City,Arsenal,Arsenal,Wiltord,46,104.3000,21.2000,Right Foot,Open Play,Regular Play,Pass,Saved,0,0,0.0102,0.0113
+2003-08-31,Manchester City,Arsenal,Arsenal,Wiltord,47,113.6000,35.3000,Left Foot,Open Play,From Throw In,Pass,Goal,1,0,0.3431,0.4423
+2003-08-31,Manchester City,Arsenal,Arsenal,Pires,52,101.0000,53.2000,Left Foot,Open Play,From Free Kick,None,Wayward,0,0,0.0199,0.0223
+2003-08-31,Manchester City,Arsenal,Arsenal,Ljungberg,52,114.7000,48.3000,Right Foot,Open Play,From Free Kick,None,Off T,0,0,0.2876,0.1429
+2003-08-31,Manchester City,Arsenal,Manchester City,Antoine Sibierski,65,107.2000,43.2000,Right Foot,Open Play,Regular Play,Cross,Saved,0,0,0.1803,0.2485
+2003-08-31,Manchester City,Arsenal,Manchester City,Nicolas Anelka,66,97.5000,46.5000,Right Foot,Open Play,Regular Play,Through Ball,Saved,0,0,0.1974,0.1169
+2003-08-31,Manchester City,Arsenal,Arsenal,Pires,67,107.8000,45.8000,Right Foot,Open Play,Regular Play,Cross,Off T,0,0,0.0899,0.0997
+2003-08-31,Manchester City,Arsenal,Manchester City,Michael Tarnat,69,71.2000,5.3000,Left Foot,Open Play,From Free Kick,None,Saved,0,0,0.0274,0.0057
+2003-08-31,Manchester City,Arsenal,Arsenal,Ljungberg,71,108.1000,37.2000,Right Foot,Open Play,From Keeper,None,Goal,1,0,0.3148,0.4494
+2003-08-31,Manchester City,Arsenal,Arsenal,Henry,92,99.4000,32.3000,Right Foot,Open Play,Regular Play,Pass,Off T,0,0,0.0323,0.0585
+2003-08-31,Manchester City,Arsenal,Manchester City,Robbie Fowler,93,111.9000,35.1000,Head,Open Play,From Corner,Corner,Off T,0,0,0.0358,0.0530
+2003-09-13,Arsenal,Portsmouth,Portsmouth,Patrik Berger,0,83.1000,40.1000,Left Foot,Free Kick,From Free Kick,None,Off T,0,0,0.0377,0.0072
+2003-09-13,Arsenal,Portsmouth,Portsmouth,Nigel Quashie,2,95.3000,46.3000,Right Foot,Open Play,Regular Play,None,Off T,0,0,0.0347,0.0396
+2003-09-13,Arsenal,Portsmouth,Portsmouth,Nigel Quashie,10,93.5000,38.5000,Left Foot,Open Play,From Free Kick,Free Kick,Blocked,0,0,0.0384,0.0384
+2003-09-13,Arsenal,Portsmouth,Portsmouth,Arjan de Zeeuw,16,104.7000,41.2000,Left Foot,Open Play,From Corner,Corner,Off T,0,0,0.0611,0.0669
+2003-09-13,Arsenal,Portsmouth,Arsenal,Parlour,19,96.6000,55.6000,Right Foot,Open Play,Regular Play,Pass,Off T,0,0,0.0120,0.0241
+2003-09-13,Arsenal,Portsmouth,Portsmouth,Yakubu Aiyegbeni,21,99.4000,49.4000,Right Foot,Open Play,From Counter,Through Ball,Saved,0,0,0.1620,0.1190
+2003-09-13,Arsenal,Portsmouth,Portsmouth,Teddy Sheringham,25,114.2000,40.1000,Head,Open Play,Regular Play,Cross,Goal,1,0,0.3980,0.6178
+2003-09-13,Arsenal,Portsmouth,Arsenal,Henry,27,82.6000,30.7000,Right Foot,Free Kick,From Free Kick,None,Blocked,0,0,0.0561,0.0073
+2003-09-13,Arsenal,Portsmouth,Arsenal,Henry,38,107.7000,40.0000,Right Foot,Penalty,Other,None,Goal,1,1,0.7405,0.7835
+2003-09-13,Arsenal,Portsmouth,Arsenal,Vieira,40,88.8000,46.7000,Right Foot,Open Play,From Throw In,Pass,Off T,0,0,0.0132,0.0270
+2003-09-13,Arsenal,Portsmouth,Arsenal,Bergkamp,41,105.4000,46.6000,Left Foot,Open Play,From Counter,None,Saved,0,0,0.0871,0.1202
+2003-09-13,Arsenal,Portsmouth,Portsmouth,Amdy Moustapha Faye,43,76.2000,53.7000,Right Foot,Open Play,From Keeper,None,Off T,0,0,0.0112,0.0094
+2003-09-13,Arsenal,Portsmouth,Arsenal,Henry,45,94.4000,47.1000,Right Foot,Open Play,Regular Play,Pass,Off T,0,0,0.0451,0.0381
+2003-09-13,Arsenal,Portsmouth,Arsenal,Parlour,45,99.6000,54.6000,Right Foot,Open Play,Regular Play,Pass,Off T,0,0,0.0505,0.0430
+2003-09-13,Arsenal,Portsmouth,Portsmouth,Yakubu Aiyegbeni,47,107.5000,51.5000,Right Foot,Open Play,From Free Kick,None,Off T,0,0,0.0907,0.1431
+2003-09-13,Arsenal,Portsmouth,Arsenal,Bergkamp,49,116.3000,31.0000,Right Foot,Open Play,Regular Play,None,Saved,0,0,0.1394,0.2180
+2003-09-13,Arsenal,Portsmouth,Portsmouth,Yakubu Aiyegbeni,49,103.0000,47.0000,Left Foot,Open Play,Regular Play,None,Off T,0,0,0.4274,0.2312
+2003-09-13,Arsenal,Portsmouth,Arsenal,Bergkamp,50,111.6000,29.2000,Left Foot,Open Play,From Goal Kick,Pass,Saved,0,0,0.0911,0.2018
+2003-09-13,Arsenal,Portsmouth,Arsenal,Edu,52,110.4000,63.1000,Left Foot,Free Kick,From Free Kick,None,Saved,0,0,0.0423,0.0081
+2003-09-13,Arsenal,Portsmouth,Arsenal,Vieira,55,112.1000,38.2000,Head,Open Play,From Corner,Corner,Off T,0,0,0.0434,0.0809
+2003-09-13,Arsenal,Portsmouth,Arsenal,Henry,64,94.8000,39.6000,Right Foot,Free Kick,From Free Kick,None,Blocked,0,0,0.1167,0.0736
+2003-09-13,Arsenal,Portsmouth,Arsenal,Henry,67,111.8000,38.0000,Head,Open Play,From Free Kick,Free Kick,Saved,0,0,0.0834,0.1095
+2003-09-13,Arsenal,Portsmouth,Arsenal,Parlour,68,101.4000,53.3000,Right Foot,Open Play,From Corner,Pass,Blocked,0,0,0.0422,0.0363
+2003-09-13,Arsenal,Portsmouth,Arsenal,Touré,79,116.5000,43.6000,Right Foot,Open Play,From Corner,Pass,Off T,0,0,0.2795,0.2836
+2003-09-13,Arsenal,Portsmouth,Arsenal,Campbell,81,113.0000,37.2000,Head,Open Play,From Free Kick,Free Kick,Off T,0,0,0.0934,0.1371
+2003-09-13,Arsenal,Portsmouth,Portsmouth,Jason Roberts,91,91.7000,4.4000,Right Foot,Open Play,From Throw In,Throw-in,Saved,0,0,0.0088,0.0045
+2003-09-13,Arsenal,Portsmouth,Arsenal,Henry,92,111.8000,39.5000,Head,Open Play,From Throw In,Pass,Saved,0,0,0.0975,0.1039
+2003-09-21,Manchester United,Arsenal,Arsenal,Ljungberg,3,106.4000,45.1000,Head,Open Play,From Throw In,Cross,Saved,0,0,0.0371,0.0651
+2003-09-21,Manchester United,Arsenal,Manchester United,Ruud van Nistelrooy,20,118.4000,33.5000,Head,Open Play,From Free Kick,Free Kick,Off T,0,0,0.2294,0.0764
+2003-09-21,Manchester United,Arsenal,Manchester United,Ruud van Nistelrooy,21,98.3000,39.4000,Right Foot,Open Play,From Free Kick,Pass,Blocked,0,0,0.0212,0.0395
+2003-09-21,Manchester United,Arsenal,Arsenal,Cole,24,96.3000,30.6000,Left Foot,Open Play,Regular Play,Pass,Off T,0,0,0.0703,0.0493
+2003-09-21,Manchester United,Arsenal,Manchester United,Quinton Fortune Kolobea,28,104.2000,41.2000,Head,Open Play,Regular Play,Pass,Saved,0,0,0.0209,0.0417
+2003-09-21,Manchester United,Arsenal,Arsenal,Bergkamp,33,98.1000,32.5000,Right Foot,Open Play,Regular Play,Pass,Wayward,0,0,0.0254,0.0454
+2003-09-21,Manchester United,Arsenal,Manchester United,Cristiano Ronaldo dos Santos Aveiro,34,96.6000,57.8000,Left Foot,Open Play,From Free Kick,Pass,Off T,0,0,0.0134,0.0107
+2003-09-21,Manchester United,Arsenal,Manchester United,Cristiano Ronaldo dos Santos Aveiro,45,96.4000,49.9000,Left Foot,Open Play,From Free Kick,Pass,Saved,0,0,0.0335,0.0337
+2003-09-21,Manchester United,Arsenal,Arsenal,Gilberto Silva,49,89.6000,40.2000,Right Foot,Open Play,From Throw In,None,Blocked,0,0,0.0128,0.0167
+2003-09-21,Manchester United,Arsenal,Arsenal,Henry,50,98.8000,65.3000,Right Foot,Open Play,From Corner,Pass,Off T,0,0,0.0137,0.0070
+2003-09-21,Manchester United,Arsenal,Manchester United,Cristiano Ronaldo dos Santos Aveiro,52,107.1000,59.9000,Right Foot,Open Play,Regular Play,Pass,Saved,0,0,0.0263,0.0080
+2003-09-21,Manchester United,Arsenal,Manchester United,Ruud van Nistelrooy,55,112.5000,53.5000,Left Foot,Open Play,From Throw In,Throw-in,Saved,0,0,0.0979,0.0646
+2003-09-21,Manchester United,Arsenal,Arsenal,Henry,65,104.2000,30.0000,Head,Open Play,From Free Kick,Cross,Off T,0,0,0.0102,0.0174
+2003-09-21,Manchester United,Arsenal,Arsenal,Edu,89,80.9000,47.6000,Left Foot,Free Kick,From Free Kick,None,Off T,0,0,0.0320,0.0074
+2003-09-21,Manchester United,Arsenal,Manchester United,Ruud van Nistelrooy,93,108.2000,40.1000,Right Foot,Penalty,Other,None,Post,0,1,0.7405,0.7835
+2003-09-26,Arsenal,Newcastle United,Arsenal,Henry,6,88.1000,38.1000,Left Foot,Open Play,From Throw In,None,Blocked,0,0,0.0100,0.0207
+2003-09-26,Arsenal,Newcastle United,Arsenal,Henry,7,116.4000,45.3000,Right Foot,Open Play,Regular Play,Cut Back,Blocked,0,0,0.1615,0.1046
+2003-09-26,Arsenal,Newcastle United,Arsenal,Parlour,10,95.7000,56.7000,Right Foot,Open Play,From Throw In,Pass,Blocked,0,0,0.0151,0.0191
+2003-09-26,Arsenal,Newcastle United,Arsenal,Henry,10,104.3000,47.0000,Right Foot,Open Play,From Throw In,None,Off T,0,0,0.0926,0.0478
+2003-09-26,Arsenal,Newcastle United,Arsenal,Henry,13,99.0000,25.4000,Right Foot,Open Play,Regular Play,None,Saved,0,0,0.0167,0.0253
+2003-09-26,Arsenal,Newcastle United,Arsenal,Wiltord,17,113.6000,46.1000,Right Foot,Open Play,From Throw In,Cut Back,Wayward,0,0,0.1249,0.1645
+2003-09-26,Arsenal,Newcastle United,Arsenal,Ljungberg,17,103.0000,39.4000,Left Foot,Open Play,From Throw In,None,Blocked,0,0,0.1193,0.0569
+2003-09-26,Arsenal,Newcastle United,Arsenal,Henry,17,117.8000,35.2000,Left Foot,Open Play,From Throw In,Cross,Goal,1,0,0.5157,0.3965
+2003-09-26,Arsenal,Newcastle United,Newcastle United,Laurent Robert,25,116.5000,42.5000,Right Foot,Open Play,Regular Play,Cross,Goal,1,0,0.8385,0.7014
+2003-09-26,Arsenal,Newcastle United,Newcastle United,Olivier Bernard,35,104.6000,28.9000,Right Foot,Open Play,Regular Play,Pass,Saved,0,0,0.0592,0.0615
+2003-09-26,Arsenal,Newcastle United,Arsenal,Henry,45,94.2000,35.7000,Right Foot,Open Play,From Throw In,Pass,Off T,0,0,0.0200,0.0448
+2003-09-26,Arsenal,Newcastle United,Arsenal,Ljungberg,49,106.9000,26.5000,Left Foot,Open Play,From Counter,Through Ball,Post,0,0,0.4349,0.1883
+2003-09-26,Arsenal,Newcastle United,Newcastle United,Craig Bellamy,49,100.7000,29.4000,Right Foot,Open Play,From Counter,Pass,Blocked,0,0,0.0313,0.0429
+2003-09-26,Arsenal,Newcastle United,Arsenal,Edu,53,93.6000,58.2000,Left Foot,Free Kick,From Free Kick,None,Off T,0,0,0.0682,0.0080
+2003-09-26,Arsenal,Newcastle United,Arsenal,Henry,57,91.7000,35.3000,Left Foot,Open Play,From Throw In,Pass,Blocked,0,0,0.0097,0.0330
+2003-09-26,Arsenal,Newcastle United,Arsenal,Gilberto Silva,66,114.3000,40.4000,Head,Open Play,From Free Kick,Free Kick,Goal,1,0,0.3885,0.2127
+2003-09-26,Arsenal,Newcastle United,Arsenal,Henry,69,113.6000,37.7000,Head,Open Play,From Free Kick,Free Kick,Wayward,0,0,0.0979,0.1148
+2003-09-26,Arsenal,Newcastle United,Arsenal,Wiltord,69,87.4000,59.9000,Right Foot,Open Play,From Free Kick,None,Saved,0,0,0.0234,0.0045
+2003-09-26,Arsenal,Newcastle United,Newcastle United,Olivier Bernard,70,109.5000,27.9000,Left Foot,Open Play,Regular Play,Through Ball,Goal,1,0,0.1937,0.0864
+2003-09-26,Arsenal,Newcastle United,Newcastle United,Laurent Robert,73,95.3000,28.3000,Right Foot,Open Play,Regular Play,None,Blocked,0,0,0.0373,0.0220
+2003-09-26,Arsenal,Newcastle United,Newcastle United,Laurent Robert,76,102.0000,62.4000,Left Foot,Free Kick,From Free Kick,None,Off T,0,0,0.0549,0.0083
+2003-09-26,Arsenal,Newcastle United,Arsenal,Henry,79,108.1000,40.3000,Right Foot,Penalty,Other,None,Goal,1,1,0.7405,0.7835
+2003-09-26,Arsenal,Newcastle United,Newcastle United,Alan Shearer,88,108.0000,31.8000,Head,Open Play,Regular Play,Cross,Off T,0,0,0.0196,0.0404
+2003-10-04,Liverpool,Arsenal,Liverpool,John Arne Semundseth Riise,3,95.9000,30.1000,Left Foot,Open Play,From Corner,Corner,Blocked,0,0,0.0385,0.0245
+2003-10-04,Liverpool,Arsenal,Liverpool,Michael Owen,7,93.4000,26.3000,Right Foot,Open Play,Regular Play,Pass,Saved,0,0,0.0147,0.0191
+2003-10-04,Liverpool,Arsenal,Liverpool,Vladimir Smicer,10,93.3000,53.9000,Right Foot,Open Play,From Throw In,Pass,Saved,0,0,0.0100,0.0201
+2003-10-04,Liverpool,Arsenal,Liverpool,Harry Kewell,13,103.3000,46.7000,Left Foot,Open Play,From Free Kick,None,Goal,1,0,0.0718,0.0564
+2003-10-04,Liverpool,Arsenal,Arsenal,Parlour,16,81.5000,39.3000,Right Foot,Open Play,From Throw In,Pass,Saved Off Target,0,0,0.0090,0.0096
+2003-10-04,Liverpool,Arsenal,Liverpool,Harry Kewell,22,107.7000,46.9000,Left Foot,Open Play,Regular Play,None,Off T,0,0,0.1208,0.1322
+2003-10-04,Liverpool,Arsenal,Arsenal,Henry,23,93.9000,49.9000,Left Foot,Open Play,From Free Kick,Pass,Saved,0,0,0.0183,0.0257
+2003-10-04,Liverpool,Arsenal,Arsenal,Touré,24,107.8000,45.0000,Right Foot,Open Play,From Corner,Corner,Off T,0,0,0.0459,0.0635
+2003-10-04,Liverpool,Arsenal,Liverpool,Michael Owen,25,98.2000,40.3000,Right Foot,Open Play,From Goal Kick,Pass,Off T,0,0,0.0882,0.1026
+2003-10-04,Liverpool,Arsenal,Liverpool,Michael Owen,28,111.5000,36.5000,Head,Open Play,From Free Kick,Free Kick,Off T,0,0,0.2158,0.1427
+2003-10-04,Liverpool,Arsenal,Arsenal,Edu,30,113.0000,38.6000,Head,Open Play,From Free Kick,Free Kick,Blocked,0,0,0.2525,0.1716
+2003-10-04,Liverpool,Arsenal,Arsenal,Parlour,39,93.9000,49.2000,Right Foot,Open Play,Regular Play,Pass,Off T,0,0,0.0320,0.0295
+2003-10-04,Liverpool,Arsenal,Arsenal,Touré,45,112.4000,40.4000,Head,Open Play,From Corner,Cross,Off T,0,0,0.1343,0.1454
+2003-10-04,Liverpool,Arsenal,Liverpool,El-Hadji Ousseynou Diouf,45,116.2000,44.3000,Head,Open Play,Regular Play,Cross,Wayward,0,0,0.3450,0.4131
+2003-10-04,Liverpool,Arsenal,Liverpool,Michael Owen,47,110.7000,42.7000,Head,Open Play,From Throw In,Cross,Off T,0,0,0.1081,0.0682
+2003-10-04,Liverpool,Arsenal,Liverpool,Steven Gerrard,50,82.0000,34.7000,Right Foot,Free Kick,From Free Kick,None,Off T,0,0,0.0281,0.0065
+2003-10-04,Liverpool,Arsenal,Arsenal,Parlour,53,91.5000,60.5000,Right Foot,Open Play,Regular Play,Pass,Saved,0,0,0.0102,0.0075
+2003-10-04,Liverpool,Arsenal,Arsenal,Gilberto Silva,56,111.5000,35.2000,Head,Open Play,From Corner,Corner,Off T,0,0,0.0467,0.0578
+2003-10-04,Liverpool,Arsenal,Arsenal,Henry,60,95.1000,40.4000,Right Foot,Open Play,From Free Kick,Pass,Saved,0,0,0.0621,0.0477
+2003-10-04,Liverpool,Arsenal,Arsenal,Pires,67,95.6000,31.7000,Right Foot,Open Play,Regular Play,Pass,Goal,1,0,0.0308,0.0395
+2003-10-04,Liverpool,Arsenal,Liverpool,Harry Kewell,69,98.3000,44.1000,Left Foot,Open Play,From Free Kick,Pass,Saved,0,0,0.0548,0.0857
+2003-10-04,Liverpool,Arsenal,Arsenal,Wiltord,74,96.0000,31.5000,Right Foot,Open Play,Regular Play,Pass,Saved,0,0,0.0296,0.0301
+2003-10-04,Liverpool,Arsenal,Liverpool,Salif Alassane Diao,77,115.3000,45.6000,Head,Open Play,From Corner,Corner,Blocked,0,0,0.1132,0.1154
+2003-10-04,Liverpool,Arsenal,Liverpool,El-Hadji Ousseynou Diouf,77,112.6000,36.6000,Right Foot,Open Play,From Corner,None,Blocked,0,0,0.0326,0.0835
+2003-10-04,Liverpool,Arsenal,Arsenal,Henry,80,83.1000,28.7000,Right Foot,Free Kick,From Free Kick,None,Saved,0,0,0.0594,0.0074
+2003-10-04,Liverpool,Arsenal,Liverpool,Anthony Le Tallec,82,95.5000,36.5000,Right Foot,Open Play,Regular Play,Pass,Off T,0,0,0.0403,0.0450
+2003-10-18,Arsenal,Chelsea,Arsenal,Henry,1,108.5000,33.5000,Right Foot,Open Play,Regular Play,Cross,Wayward,0,0,0.1342,0.1657
+2003-10-18,Arsenal,Chelsea,Arsenal,Edu,4,93.2000,47.4000,Left Foot,Free Kick,From Free Kick,None,Goal,1,0,0.0872,0.0543
+2003-10-18,Arsenal,Chelsea,Chelsea,Hernán Jorge Crespo,7,91.5000,30.6000,Right Foot,Open Play,Regular Play,Through Ball,Goal,1,0,0.0286,0.0233
+2003-10-18,Arsenal,Chelsea,Chelsea,Hernán Jorge Crespo,15,109.6000,40.6000,Head,Open Play,From Free Kick,Free Kick,Off T,0,0,0.0627,0.0559
+2003-10-18,Arsenal,Chelsea,Chelsea,Glen Johnson,26,101.4000,54.8000,Left Foot,Open Play,From Goal Kick,Pass,Blocked,0,0,0.0155,0.0361
+2003-10-18,Arsenal,Chelsea,Chelsea,Frank Lampard,27,89.1000,33.7000,Right Foot,Open Play,From Throw In,Pass,Saved,0,0,0.0154,0.0233
+2003-10-18,Arsenal,Chelsea,Chelsea,Glen Johnson,31,91.9000,59.2000,Left Foot,Open Play,From Throw In,Pass,Saved,0,0,0.0225,0.0072
+2003-10-18,Arsenal,Chelsea,Arsenal,Lauren,33,99.7000,47.5000,Left Foot,Open Play,Regular Play,Pass,Off T,0,0,0.0815,0.0804
+2003-10-18,Arsenal,Chelsea,Arsenal,Edu,34,103.3000,40.1000,Left Foot,Open Play,From Free Kick,None,Saved,0,0,0.1125,0.0528
+2003-10-18,Arsenal,Chelsea,Chelsea,"Gérémi Sorele N""Djitap Fotso",36,83.4000,32.8000,Right Foot,Open Play,Regular Play,Pass,Off T,0,0,0.0116,0.0059
+2003-10-18,Arsenal,Chelsea,Chelsea,Hernán Jorge Crespo,42,105.3000,59.9000,Right Foot,Open Play,Regular Play,Pass,Off T,0,0,0.0246,0.0144
+2003-10-18,Arsenal,Chelsea,Arsenal,Pires,45,96.4000,28.1000,Right Foot,Open Play,From Corner,None,Blocked,0,0,0.0107,0.0180
+2003-10-18,Arsenal,Chelsea,Arsenal,Henry,49,107.8000,38.7000,Head,Open Play,From Throw In,Cross,Off T,0,0,0.0664,0.0707
+2003-10-18,Arsenal,Chelsea,Arsenal,Pires,52,97.9000,30.4000,Right Foot,Open Play,Regular Play,Pass,Off T,0,0,0.0219,0.0352
+2003-10-18,Arsenal,Chelsea,Arsenal,Gilberto Silva,54,96.9000,39.8000,Right Foot,Open Play,From Goal Kick,None,Saved,0,0,0.0271,0.0293
+2003-10-18,Arsenal,Chelsea,Arsenal,Pires,56,103.8000,23.9000,Right Foot,Open Play,From Free Kick,None,Saved,0,0,0.0115,0.0238
+2003-10-18,Arsenal,Chelsea,Arsenal,Pires,57,98.5000,41.9000,Right Foot,Open Play,From Corner,None,Saved Off Target,0,0,0.0392,0.0394
+2003-10-18,Arsenal,Chelsea,Arsenal,Henry,72,111.1000,43.2000,Right Foot,Open Play,Regular Play,Pass,Saved,0,0,0.3781,0.1867
+2003-10-18,Arsenal,Chelsea,Arsenal,Kanu,72,112.5000,45.3000,Head,Open Play,From Corner,Corner,Post,0,0,0.0799,0.0869
+2003-10-18,Arsenal,Chelsea,Arsenal,Henry,74,110.6000,40.6000,Other,Open Play,From Free Kick,None,Goal,1,0,0.7960,0.9062
+2003-10-18,Arsenal,Chelsea,Arsenal,Henry,76,110.9000,33.6000,Head,Open Play,From Goal Kick,Cross,Off T,0,0,0.0397,0.0420
+2003-10-18,Arsenal,Chelsea,Arsenal,Bergkamp,77,99.6000,33.5000,Right Foot,Open Play,From Free Kick,Free Kick,Off T,0,0,0.0649,0.0754
+2003-10-18,Arsenal,Chelsea,Chelsea,Joe Cole,91,102.4000,45.1000,Right Foot,Open Play,From Free Kick,Pass,Off T,0,0,0.0452,0.0971
+2003-10-26,Charlton Athletic,Arsenal,Arsenal,Henry,8,91.1000,35.9000,Right Foot,Free Kick,From Free Kick,None,Blocked,0,0,0.0404,0.0448
+2003-10-26,Charlton Athletic,Arsenal,Arsenal,Ljungberg,13,99.7000,58.4000,Left Foot,Open Play,Regular Play,Pass,Off T,0,0,0.0197,0.0127
+2003-10-26,Charlton Athletic,Arsenal,Charlton Athletic,Scott Parker,25,95.5000,36.9000,Right Foot,Open Play,Regular Play,Pass,Blocked,0,0,0.0533,0.0488
+2003-10-26,Charlton Athletic,Arsenal,Charlton Athletic,Paolo Di Canio,26,107.9000,40.1000,Right Foot,Penalty,Other,None,Goal,1,1,0.7405,0.7835
+2003-10-26,Charlton Athletic,Arsenal,Arsenal,Cole,28,105.5000,26.3000,Right Foot,Open Play,From Corner,None,Blocked,0,0,0.0348,0.0298
+2003-10-26,Charlton Athletic,Arsenal,Arsenal,Henry,32,100.1000,54.0000,Left Foot,Open Play,Regular Play,Pass,Post,0,0,0.0218,0.0409
+2003-10-26,Charlton Athletic,Arsenal,Charlton Athletic,Jonatan Lillebror Johansson,35,95.2000,40.2000,Left Foot,Open Play,From Throw In,Pass,Off T,0,0,0.0682,0.0391
+2003-10-26,Charlton Athletic,Arsenal,Arsenal,Henry,39,97.5000,30.9000,Right Foot,Free Kick,From Free Kick,None,Goal,1,0,0.0999,0.0694
+2003-10-26,Charlton Athletic,Arsenal,Charlton Athletic,Jonatan Lillebror Johansson,43,109.0000,28.0000,Left Foot,Open Play,From Free Kick,Pass,Blocked,0,0,0.0425,0.0508
+2003-10-26,Charlton Athletic,Arsenal,Arsenal,Henry,47,99.1000,58.1000,Right Foot,Free Kick,From Free Kick,None,Off T,0,0,0.0720,0.0190
+2003-10-26,Charlton Athletic,Arsenal,Charlton Athletic,Jason Joseph Euell,58,94.2000,34.3000,Left Foot,Open Play,Regular Play,Pass,Saved,0,0,0.0526,0.0350
+2003-10-26,Charlton Athletic,Arsenal,Arsenal,Bergkamp,63,92.6000,50.0000,Right Foot,Open Play,Regular Play,Pass,Saved,0,0,0.0114,0.0242
+2003-10-26,Charlton Athletic,Arsenal,Charlton Athletic,Hermann Hreidarsson,68,112.1000,37.6000,Head,Open Play,From Corner,Corner,Saved,0,0,0.0520,0.0725
+2003-10-26,Charlton Athletic,Arsenal,Charlton Athletic,Jason Joseph Euell,68,108.0000,31.8000,Right Foot,Open Play,From Corner,Corner,Wayward,0,0,0.0327,0.0615
+2003-10-26,Charlton Athletic,Arsenal,Arsenal,Parlour,76,82.9000,45.8000,Right Foot,Open Play,From Throw In,None,Off T,0,0,0.0099,0.0066
+2003-10-26,Charlton Athletic,Arsenal,Arsenal,Henry,79,95.2000,29.0000,Right Foot,Open Play,Regular Play,Pass,Off T,0,0,0.0253,0.0291
+2003-10-26,Charlton Athletic,Arsenal,Arsenal,Kanu,83,117.8000,50.1000,Right Foot,Open Play,From Counter,Pass,Saved,0,0,0.0740,0.0263
+2003-10-26,Charlton Athletic,Arsenal,Arsenal,Henry,86,87.0000,47.0000,Right Foot,Free Kick,From Free Kick,None,Off T,0,0,0.0312,0.0210
+2003-11-01,Leeds United,Arsenal,Leeds United,Lamine Sakho,1,104.7000,28.1000,Left Foot,Open Play,From Throw In,Cross,Saved,0,0,0.0379,0.0482
+2003-11-01,Leeds United,Arsenal,Leeds United,Michael Bridges,5,100.4000,22.6000,Right Foot,Open Play,Regular Play,Pass,Blocked,0,0,0.0210,0.0261
+2003-11-01,Leeds United,Arsenal,Arsenal,Henry,7,112.3000,29.4000,Right Foot,Open Play,From Free Kick,Pass,Goal,1,0,0.1997,0.3401
+2003-11-01,Leeds United,Arsenal,Leeds United,Jermaine Pennant,14,108.8000,57.1000,Right Foot,Open Play,Regular Play,Pass,Blocked,0,0,0.0397,0.0234
+2003-11-01,Leeds United,Arsenal,Arsenal,Pires,16,113.4000,30.0000,Left Foot,Open Play,Regular Play,None,Goal,1,0,0.3831,0.3018
+2003-11-01,Leeds United,Arsenal,Arsenal,Bergkamp,31,100.7000,43.1000,Right Foot,Open Play,Regular Play,Pass,Post,0,0,0.0995,0.1097
+2003-11-01,Leeds United,Arsenal,Arsenal,Henry,31,110.3000,28.1000,Right Foot,Open Play,Regular Play,None,Goal,1,0,0.2534,0.1428
+2003-11-01,Leeds United,Arsenal,Arsenal,Bergkamp,35,102.5000,59.1000,Right Foot,Open Play,From Throw In,None,Saved,0,0,0.0216,0.0107
+2003-11-01,Leeds United,Arsenal,Leeds United,Michael Bridges,42,111.6000,42.4000,Head,Open Play,From Free Kick,Free Kick,Blocked,0,0,0.1075,0.0819
+2003-11-01,Leeds United,Arsenal,Arsenal,Henry,44,107.8000,53.1000,Right Foot,Open Play,From Free Kick,Through Ball,Off T,0,0,0.2799,0.1338
+2003-11-01,Leeds United,Arsenal,Arsenal,Gilberto Silva,49,107.3000,43.3000,Left Foot,Open Play,From Free Kick,Pass,Goal,1,0,0.0746,0.0873
+2003-11-01,Leeds United,Arsenal,Leeds United,René Salomon Olembé-Olembé,52,95.4000,29.1000,Left Foot,Open Play,From Throw In,Pass,Blocked,0,0,0.0170,0.0273
+2003-11-01,Leeds United,Arsenal,Leeds United,Lamine Sakho,52,103.0000,35.9000,Right Foot,Open Play,From Throw In,None,Saved,0,0,0.0739,0.0831
+2003-11-01,Leeds United,Arsenal,Leeds United,Alan Smith,55,97.6000,53.4000,Left Foot,Open Play,From Free Kick,Pass,Off T,0,0,0.0200,0.0361
+2003-11-01,Leeds United,Arsenal,Leeds United,Alan Smith,62,112.0000,33.1000,Right Foot,Open Play,Regular Play,Cross,Goal,1,0,0.1312,0.1850
+2003-11-01,Leeds United,Arsenal,Leeds United,Alan Smith,67,100.9000,32.1000,Right Foot,Open Play,Regular Play,Pass,Post,0,0,0.0408,0.0411
+2003-11-01,Leeds United,Arsenal,Leeds United,Alan Smith,75,92.7000,48.7000,Right Foot,Open Play,Regular Play,Pass,Off T,0,0,0.0134,0.0257
+2003-11-01,Leeds United,Arsenal,Arsenal,Parlour,76,107.8000,41.7000,Right Foot,Open Play,From Goal Kick,None,Saved,0,0,0.3502,0.3127
+2003-11-01,Leeds United,Arsenal,Arsenal,Henry,76,111.7000,32.1000,Right Foot,Open Play,From Goal Kick,None,Blocked,0,0,0.4846,0.4060
+2003-11-01,Leeds United,Arsenal,Arsenal,Aliadière,78,113.5000,43.7000,Head,Open Play,Regular Play,Cross,Off T,0,0,0.2617,0.2681
+2003-11-01,Leeds United,Arsenal,Arsenal,Lauren,80,105.9000,50.3000,Right Foot,Open Play,Regular Play,Cut Back,Blocked,0,0,0.0701,0.0885
+2003-11-01,Leeds United,Arsenal,Arsenal,Edu,81,114.1000,43.1000,Head,Open Play,From Corner,Corner,Off T,0,0,0.1333,0.0971
+2003-11-01,Leeds United,Arsenal,Arsenal,Gilberto Silva,83,101.1000,47.5000,Left Foot,Open Play,Regular Play,Pass,Blocked,0,0,0.0526,0.0574
+2003-11-01,Leeds United,Arsenal,Leeds United,Seth Johnson,87,92.1000,44.1000,Right Foot,Free Kick,From Free Kick,None,Off T,0,0,0.1091,0.0529
+2003-11-08,Arsenal,Tottenham Hotspur,Tottenham Hotspur,Hélder Manuel Marques Postiga,1,91.6000,46.5000,Left Foot,Open Play,Regular Play,None,Blocked,0,0,0.0124,0.0257
+2003-11-08,Arsenal,Tottenham Hotspur,Tottenham Hotspur,Darren Anderton,3,112.7000,37.1000,Right Foot,Open Play,From Throw In,None,Goal,1,0,0.4443,0.4979
+2003-11-08,Arsenal,Tottenham Hotspur,Arsenal,Henry,5,88.1000,47.8000,Right Foot,Open Play,From Free Kick,Pass,Saved,0,0,0.0102,0.0277
+2003-11-08,Arsenal,Tottenham Hotspur,Arsenal,Henry,11,109.9000,26.1000,Right Foot,Open Play,Regular Play,Pass,Saved,0,0,0.0451,0.0560
+2003-11-08,Arsenal,Tottenham Hotspur,Arsenal,Henry,13,94.4000,56.7000,Right Foot,Free Kick,From Free Kick,None,Blocked,0,0,0.0414,0.0150
+2003-11-08,Arsenal,Tottenham Hotspur,Arsenal,Henry,14,101.4000,49.3000,Left Foot,Free Kick,From Free Kick,None,Off T,0,0,0.1159,0.0867
+2003-11-08,Arsenal,Tottenham Hotspur,Tottenham Hotspur,Hélder Manuel Marques Postiga,15,93.7000,43.8000,Left Foot,Open Play,From Throw In,Pass,Off T,0,0,0.0438,0.0380
+2003-11-08,Arsenal,Tottenham Hotspur,Arsenal,Gilberto Silva,18,87.7000,47.5000,Right Foot,Open Play,From Free Kick,None,Off T,0,0,0.0071,0.0146
+2003-11-08,Arsenal,Tottenham Hotspur,Arsenal,Parlour,22,93.6000,34.9000,Right Foot,Open Play,From Corner,None,Wayward,0,0,0.0126,0.0185
+2003-11-08,Arsenal,Tottenham Hotspur,Arsenal,Parlour,38,98.8000,36.0000,Right Foot,Open Play,From Throw In,Pass,Off T,0,0,0.0963,0.0474
+2003-11-08,Arsenal,Tottenham Hotspur,Tottenham Hotspur,Hélder Manuel Marques Postiga,39,107.7000,24.1000,Right Foot,Open Play,From Counter,None,Saved,0,0,0.1693,0.1041
+2003-11-08,Arsenal,Tottenham Hotspur,Arsenal,Kanu,42,90.1000,41.4000,Left Foot,Open Play,From Throw In,Pass,Off T,0,0,0.0141,0.0273
+2003-11-08,Arsenal,Tottenham Hotspur,Tottenham Hotspur,Hélder Manuel Marques Postiga,43,106.0000,30.8000,Left Foot,Open Play,Regular Play,Cross,Blocked,0,0,0.0658,0.0756
+2003-11-08,Arsenal,Tottenham Hotspur,Arsenal,Gilberto Silva,50,113.9000,42.5000,Head,Open Play,From Free Kick,Free Kick,Off T,0,0,0.1455,0.1391
+2003-11-08,Arsenal,Tottenham Hotspur,Tottenham Hotspur,Hélder Manuel Marques Postiga,52,102.6000,19.2000,Right Foot,Open Play,Regular Play,Pass,Off T,0,0,0.0201,0.0088
+2003-11-08,Arsenal,Tottenham Hotspur,Arsenal,Henry,70,97.6000,46.6000,Right Foot,Open Play,From Throw In,None,Off T,0,0,0.0303,0.0378
+2003-11-08,Arsenal,Tottenham Hotspur,Arsenal,Henry,73,112.4000,46.1000,Left Foot,Open Play,Regular Play,Through Ball,Saved,0,0,0.5554,0.5218
+2003-11-08,Arsenal,Tottenham Hotspur,Arsenal,Pires,73,115.1000,37.8000,Left Foot,Open Play,Regular Play,None,Goal,1,0,0.4757,0.6643
+2003-11-08,Arsenal,Tottenham Hotspur,Arsenal,Henry,74,92.7000,50.1000,Right Foot,Open Play,From Free Kick,Free Kick,Blocked,0,0,0.0106,0.0274
+2003-11-08,Arsenal,Tottenham Hotspur,Tottenham Hotspur,Ledley King,76,114.9000,45.8000,Head,Open Play,From Corner,Corner,Off T,0,0,0.0525,0.0894
+2003-11-08,Arsenal,Tottenham Hotspur,Arsenal,Ljungberg,81,98.2000,29.8000,Right Foot,Open Play,Regular Play,Pass,Goal,1,0,0.0334,0.0445
+2003-11-22,Birmingham City,Arsenal,Arsenal,Henry,2,89.4000,44.0000,Right Foot,Open Play,From Throw In,Pass,Off T,0,0,0.0136,0.0250
+2003-11-22,Birmingham City,Arsenal,Arsenal,Ljungberg,3,109.3000,41.2000,Right Foot,Open Play,Regular Play,Through Ball,Goal,1,0,0.5678,0.5462
+2003-11-22,Birmingham City,Arsenal,Arsenal,Bergkamp,8,100.8000,43.3000,Right Foot,Open Play,From Free Kick,Pass,Off T,0,0,0.0471,0.0809
+2003-11-22,Birmingham City,Arsenal,Arsenal,Henry,9,104.6000,49.5000,Right Foot,Open Play,From Goal Kick,None,Saved,0,0,0.1423,0.1875
+2003-11-22,Birmingham City,Arsenal,Birmingham City,Stan Lazaridis,14,114.8000,46.9000,Left Foot,Open Play,From Throw In,Cross,Off T,0,0,0.1400,0.1874
+2003-11-22,Birmingham City,Arsenal,Birmingham City,Stan Lazaridis,28,113.8000,24.5000,Left Foot,Open Play,From Throw In,Pass,Saved,0,0,0.0365,0.0184
+2003-11-22,Birmingham City,Arsenal,Birmingham City,Matthew Upson,31,111.5000,39.2000,Head,Open Play,From Corner,Corner,Off T,0,0,0.0766,0.0672
+2003-11-22,Birmingham City,Arsenal,Birmingham City,David Dunn,41,92.5000,49.6000,Right Foot,Open Play,From Free Kick,Pass,Blocked,0,0,0.0177,0.0223
+2003-11-22,Birmingham City,Arsenal,Arsenal,Henry,47,113.4000,28.2000,Right Foot,Open Play,From Goal Kick,Pass,Saved,0,0,0.1029,0.1531
+2003-11-22,Birmingham City,Arsenal,Birmingham City,Mikael Forssell,65,113.1000,36.0000,Head,Open Play,From Throw In,Cross,Off T,0,0,0.1126,0.1591
+2003-11-22,Birmingham City,Arsenal,Birmingham City,Stephen Clemence,72,106.9000,57.7000,Left Foot,Open Play,From Throw In,Pass,Off T,0,0,0.0174,0.0316
+2003-11-22,Birmingham City,Arsenal,Arsenal,Ljungberg,75,115.8000,51.1000,Right Foot,Open Play,Regular Play,Pass,Blocked,0,0,0.0311,0.0283
+2003-11-22,Birmingham City,Arsenal,Arsenal,Bergkamp,79,104.1000,44.3000,Right Foot,Open Play,From Counter,Through Ball,Goal,1,0,0.5606,0.5539
+2003-11-22,Birmingham City,Arsenal,Birmingham City,Matthew Upson,83,115.2000,36.5000,Head,Open Play,From Corner,Corner,Off T,0,0,0.1065,0.1657
+2003-11-22,Birmingham City,Arsenal,Arsenal,Pires,87,112.6000,35.7000,Right Foot,Open Play,Regular Play,Pass,Goal,1,0,0.3639,0.4909
+2003-11-22,Birmingham City,Arsenal,Birmingham City,David Dunn,91,91.0000,48.2000,Right Foot,Open Play,From Free Kick,Pass,Off T,0,0,0.0193,0.0223
+2003-11-30,Arsenal,Fulham,Fulham,Zat Knight,0,88.6000,38.4000,Right Foot,Open Play,From Free Kick,Free Kick,Blocked,0,0,0.0127,0.0209
+2003-11-30,Arsenal,Fulham,Arsenal,Touré,5,115.5000,39.1000,Right Foot,Open Play,From Corner,Pass,Off T,0,0,0.2095,0.2568
+2003-11-30,Arsenal,Fulham,Arsenal,Ljungberg,12,95.6000,35.5000,Right Foot,Open Play,Regular Play,None,Saved,0,0,0.0192,0.0386
+2003-11-30,Arsenal,Fulham,Arsenal,Ljungberg,15,108.1000,34.3000,Left Foot,Open Play,From Corner,Through Ball,Saved,0,0,0.2744,0.1974
+2003-11-30,Arsenal,Fulham,Arsenal,Ljungberg,20,110.6000,51.2000,Left Foot,Open Play,From Counter,Pass,Off T,0,0,0.0849,0.0672
+2003-11-30,Arsenal,Fulham,Arsenal,Henry,23,100.7000,20.8000,Right Foot,Open Play,Regular Play,Pass,Off T,0,0,0.0301,0.0145
+2003-11-30,Arsenal,Fulham,Arsenal,Edu,25,100.9000,22.6000,Left Foot,Open Play,Regular Play,None,Off T,0,0,0.0187,0.0283
+2003-11-30,Arsenal,Fulham,Arsenal,Pires,27,108.7000,27.4000,Right Foot,Open Play,Regular Play,Cut Back,Off T,0,0,0.0840,0.0608
+2003-11-30,Arsenal,Fulham,Arsenal,Henry,29,103.4000,38.7000,Right Foot,Open Play,Regular Play,Pass,Saved,0,0,0.2047,0.1457
+2003-11-30,Arsenal,Fulham,Arsenal,Bergkamp,31,97.3000,32.7000,Right Foot,Open Play,From Throw In,Pass,Saved,0,0,0.0324,0.0468
+2003-11-30,Arsenal,Fulham,Arsenal,Henry,33,96.3000,26.7000,Right Foot,Open Play,Regular Play,Pass,Saved,0,0,0.0144,0.0251
+2003-11-30,Arsenal,Fulham,Arsenal,Henry,35,108.3000,34.2000,Right Foot,Open Play,From Free Kick,Cross,Saved,0,0,0.0847,0.1494
+2003-11-30,Arsenal,Fulham,Fulham,Sean Davis,39,88.2000,39.4000,Right Foot,Open Play,From Free Kick,Free Kick,Off T,0,0,0.0132,0.0204
+2003-11-30,Arsenal,Fulham,Arsenal,Gilberto Silva,41,84.8000,40.0000,Right Foot,Open Play,From Throw In,Pass,Off T,0,0,0.0158,0.0196
+2003-11-30,Arsenal,Fulham,Arsenal,Ljungberg,42,92.3000,44.5000,Right Foot,Open Play,Regular Play,None,Saved,0,0,0.0313,0.0292
+2003-11-30,Arsenal,Fulham,Arsenal,Henry,43,115.9000,41.9000,Head,Open Play,From Corner,Corner,Off T,0,0,0.1668,0.1349
+2003-11-30,Arsenal,Fulham,Arsenal,Bergkamp,46,103.7000,42.4000,Right Foot,Open Play,Regular Play,Pass,Saved,0,0,0.2199,0.1439
+2003-11-30,Arsenal,Fulham,Fulham,Steed Malbranque,48,94.4000,51.9000,Right Foot,Open Play,From Free Kick,Pass,Off T,0,0,0.0214,0.0341
+2003-11-30,Arsenal,Fulham,Fulham,Louis Saha,52,100.6000,44.6000,Left Foot,Open Play,From Counter,Pass,Saved Off Target,0,0,0.0597,0.1300
+2003-11-30,Arsenal,Fulham,Arsenal,Bergkamp,61,111.3000,51.8000,Right Foot,Open Play,Regular Play,Pass,Saved,0,0,0.0855,0.1704
+2003-11-30,Arsenal,Fulham,Arsenal,Ljungberg,61,104.1000,45.7000,Left Foot,Open Play,Regular Play,None,Saved,0,0,0.1039,0.1222
+2003-11-30,Arsenal,Fulham,Fulham,Sylvain Legwinski,61,84.5000,41.2000,Right Foot,Open Play,Regular Play,None,Off T,0,0,0.0060,0.0136
+2003-11-30,Arsenal,Fulham,Arsenal,Campbell,63,112.7000,45.1000,Head,Open Play,From Corner,Corner,Blocked,0,0,0.0571,0.0833
+2003-11-30,Arsenal,Fulham,Fulham,Moritz Volz,63,100.4000,19.9000,Left Foot,Open Play,From Counter,Pass,Off T,0,0,0.0186,0.0097
+2003-11-30,Arsenal,Fulham,Fulham,Steed Malbranque,65,109.9000,38.7000,Head,Open Play,From Free Kick,Pass,Off T,0,0,0.0843,0.1023
+2003-11-30,Arsenal,Fulham,Arsenal,Bergkamp,69,106.0000,45.1000,Right Foot,Open Play,Regular Play,None,Off T,0,0,0.1075,0.0984
+2003-11-30,Arsenal,Fulham,Arsenal,Henry,70,104.8000,27.1000,Right Foot,Open Play,Regular Play,Pass,Off T,0,0,0.0481,0.0760
+2003-11-30,Arsenal,Fulham,Arsenal,Henry,71,93.0000,38.7000,Right Foot,Open Play,Regular Play,Pass,Saved,0,0,0.0356,0.0316
+2003-11-30,Arsenal,Fulham,Arsenal,Henry,76,102.8000,32.6000,Right Foot,Open Play,From Throw In,Cross,Blocked,0,0,0.0344,0.0477
+2003-11-30,Arsenal,Fulham,Arsenal,Ljungberg,76,106.9000,24.9000,Right Foot,Open Play,From Throw In,Pass,Off T,0,0,0.0216,0.0377
+2003-11-30,Arsenal,Fulham,Arsenal,Kanu,84,102.7000,49.3000,Right Foot,Open Play,From Throw In,None,Saved,0,0,0.0500,0.0971
+2003-11-30,Arsenal,Fulham,Arsenal,Kanu,86,103.1000,35.4000,Right Foot,Open Play,Regular Play,Cross,Blocked,0,0,0.0707,0.0557
+2003-12-06,Leicester City,Arsenal,Arsenal,Gilberto Silva,1,85.2000,39.6000,Left Foot,Open Play,From Throw In,Pass,Off T,0,0,0.0153,0.0189
+2003-12-06,Leicester City,Arsenal,Leicester City,James Scowcroft,5,112.5000,29.7000,Head,Open Play,From Free Kick,Free Kick,Off T,0,0,0.0273,0.0398
+2003-12-06,Leicester City,Arsenal,Leicester City,Leslie Ferdinand,7,116.5000,59.3000,Right Foot,Open Play,Regular Play,Pass,Off T,0,0,0.0507,0.0094
+2003-12-06,Leicester City,Arsenal,Arsenal,Aliadière,11,92.0000,31.1000,Right Foot,Open Play,From Throw In,Pass,Blocked,0,0,0.0133,0.0241
+2003-12-06,Leicester City,Arsenal,Arsenal,Cole,11,102.8000,25.9000,Left Foot,Open Play,From Throw In,Pass,Blocked,0,0,0.0258,0.0293
+2003-12-06,Leicester City,Arsenal,Arsenal,Aliadière,16,106.7000,52.0000,Right Foot,Open Play,Regular Play,Through Ball,Saved,0,0,0.2012,0.1062
+2003-12-06,Leicester City,Arsenal,Leicester City,Marcus Bent,26,105.2000,54.2000,Right Foot,Open Play,Regular Play,None,Blocked,0,0,0.0265,0.0264
+2003-12-06,Leicester City,Arsenal,Leicester City,Callum Davidson,35,95.5000,58.2000,Left Foot,Open Play,From Throw In,None,Off T,0,0,0.0117,0.0083
+2003-12-06,Leicester City,Arsenal,Arsenal,Edu,42,94.2000,51.8000,Left Foot,Free Kick,From Free Kick,None,Blocked,0,0,0.0425,0.0388
+2003-12-06,Leicester City,Arsenal,Arsenal,Gilberto Silva,46,91.4000,39.1000,Right Foot,Open Play,Regular Play,Pass,Saved,0,0,0.0259,0.0319
+2003-12-06,Leicester City,Arsenal,Arsenal,Aliadière,57,91.4000,49.0000,Right Foot,Open Play,From Throw In,Pass,Blocked,0,0,0.0257,0.0347
+2003-12-06,Leicester City,Arsenal,Arsenal,Gilberto Silva,58,86.7000,43.8000,Right Foot,Open Play,From Throw In,Pass,Off T,0,0,0.0095,0.0195
+2003-12-06,Leicester City,Arsenal,Arsenal,Gilberto Silva,59,113.8000,41.0000,Head,Open Play,Regular Play,Cross,Goal,1,0,0.3392,0.2854
+2003-12-06,Leicester City,Arsenal,Arsenal,Gilberto Silva,65,110.7000,32.0000,Right Foot,Open Play,From Free Kick,Free Kick,Saved to Post,0,0,0.1153,0.0551
+2003-12-06,Leicester City,Arsenal,Arsenal,Aliadière,65,114.3000,45.6000,Head,Open Play,From Free Kick,None,Blocked,0,0,0.0798,0.1623
+2003-12-06,Leicester City,Arsenal,Arsenal,Touré,75,105.6000,55.6000,Right Foot,Open Play,Regular Play,Pass,Off T,0,0,0.0594,0.0641
+2003-12-06,Leicester City,Arsenal,Leicester City,Craig Hignett,79,85.8000,42.0000,Right Foot,Free Kick,From Free Kick,None,Off T,0,0,0.0473,0.0191
+2003-12-06,Leicester City,Arsenal,Arsenal,Edu,85,86.3000,42.9000,Left Foot,Open Play,From Throw In,Pass,Blocked,0,0,0.0099,0.0211
+2003-12-06,Leicester City,Arsenal,Leicester City,Craig Hignett,92,112.0000,44.4000,Right Foot,Open Play,Regular Play,Pass,Goal,1,0,0.3514,0.2499
+2003-12-14,Arsenal,Blackburn Rovers,Blackburn Rovers,Dwight Yorke,0,103.9000,37.4000,Right Foot,Open Play,From Kick Off,Pass,Off T,0,0,0.1316,0.1484
+2003-12-14,Arsenal,Blackburn Rovers,Blackburn Rovers,Markus Babbel,8,109.7000,43.8000,Head,Open Play,From Free Kick,Free Kick,Off T,0,0,0.1131,0.0611
+2003-12-14,Arsenal,Blackburn Rovers,Arsenal,Bergkamp,10,111.5000,47.4000,Right Foot,Open Play,Regular Play,Cut Back,Goal,1,0,0.2368,0.1164
+2003-12-14,Arsenal,Blackburn Rovers,Arsenal,Bergkamp,13,88.6000,39.0000,Right Foot,Open Play,From Throw In,Pass,Blocked,0,0,0.0104,0.0163
+2003-12-14,Arsenal,Blackburn Rovers,Arsenal,Pires,14,106.5000,38.8000,Head,Open Play,From Throw In,Pass,Saved,0,0,0.0718,0.0815
+2003-12-14,Arsenal,Blackburn Rovers,Blackburn Rovers,Barry Ferguson,15,88.9000,33.3000,Right Foot,Open Play,From Keeper,Pass,Saved,0,0,0.0144,0.0224
+2003-12-14,Arsenal,Blackburn Rovers,Arsenal,Vieira,20,104.8000,36.0000,Left Foot,Open Play,Regular Play,Pass,Off T,0,0,0.1470,0.1176
+2003-12-14,Arsenal,Blackburn Rovers,Arsenal,Henry,25,85.1000,40.7000,Right Foot,Open Play,From Free Kick,Pass,Saved,0,0,0.0100,0.0182
+2003-12-14,Arsenal,Blackburn Rovers,Arsenal,Pires,29,102.3000,35.7000,Right Foot,Open Play,Regular Play,None,Post,0,0,0.0749,0.1056
+2003-12-14,Arsenal,Blackburn Rovers,Arsenal,Ljungberg,36,99.6000,46.6000,Right Foot,Open Play,Regular Play,Pass,Blocked,0,0,0.0964,0.0659
+2003-12-14,Arsenal,Blackburn Rovers,Arsenal,Pires,36,111.9000,33.4000,Head,Open Play,Regular Play,None,Off T,0,0,0.1713,0.1223
+2003-12-14,Arsenal,Blackburn Rovers,Arsenal,Henry,39,105.7000,35.7000,Right Foot,Open Play,From Counter,Pass,Saved,0,0,0.3877,0.2687
+2003-12-14,Arsenal,Blackburn Rovers,Arsenal,Ljungberg,46,102.7000,45.3000,Right Foot,Open Play,From Counter,Pass,Saved,0,0,0.1243,0.2390
+2003-12-14,Arsenal,Blackburn Rovers,Blackburn Rovers,Barry Ferguson,50,102.3000,43.1000,Left Foot,Open Play,Regular Play,None,Off T,0,0,0.0327,0.0458
+2003-12-14,Arsenal,Blackburn Rovers,Blackburn Rovers,Tugay Kerimoğlu,56,93.6000,48.6000,Right Foot,Open Play,From Free Kick,Pass,Off T,0,0,0.0117,0.0326
+2003-12-14,Arsenal,Blackburn Rovers,Blackburn Rovers,Barry Ferguson,67,112.0000,27.0000,Left Foot,Open Play,Regular Play,Pass,Saved,0,0,0.0748,0.0685
+2003-12-14,Arsenal,Blackburn Rovers,Arsenal,Ljungberg,69,106.0000,56.5000,Right Foot,Open Play,From Corner,None,Blocked,0,0,0.0184,0.0306
+2003-12-14,Arsenal,Blackburn Rovers,Arsenal,Henry,70,116.4000,35.5000,Head,Open Play,From Free Kick,Free Kick,Saved,0,0,0.2648,0.2083
+2003-12-14,Arsenal,Blackburn Rovers,Arsenal,Henry,77,97.6000,29.8000,Right Foot,Free Kick,From Free Kick,None,Off T,0,0,0.0720,0.0635
+2003-12-14,Arsenal,Blackburn Rovers,Blackburn Rovers,Craig Short,82,116.7000,33.2000,Head,Open Play,From Corner,Corner,Saved,0,0,0.1968,0.1071
+2003-12-14,Arsenal,Blackburn Rovers,Blackburn Rovers,Dwight Yorke,82,114.7000,41.3000,Right Foot,Open Play,From Corner,None,Off T,0,0,0.2235,0.3213
+2003-12-14,Arsenal,Blackburn Rovers,Arsenal,Henry,85,104.2000,33.8000,Right Foot,Open Play,From Free Kick,Cut Back,Saved,0,0,0.2582,0.1376
+2003-12-14,Arsenal,Blackburn Rovers,Arsenal,Pires,91,113.6000,42.9000,Right Foot,Open Play,From Counter,Cross,Blocked,0,0,0.4599,0.3884
+2003-12-20,Bolton Wanderers,Arsenal,Bolton Wanderers,Kevin Cyril Davies,4,104.5000,36.0000,Right Foot,Open Play,Regular Play,Cross,Blocked,0,0,0.1851,0.1405
+2003-12-20,Bolton Wanderers,Arsenal,Bolton Wanderers,Kevin Cyril Davies,4,104.1000,38.9000,Right Foot,Open Play,Regular Play,None,Saved,0,0,0.0762,0.0613
+2003-12-20,Bolton Wanderers,Arsenal,Bolton Wanderers,Kevin Nolan,7,111.0000,49.8000,Right Foot,Open Play,From Free Kick,Pass,Saved,0,0,0.0651,0.1335
+2003-12-20,Bolton Wanderers,Arsenal,Arsenal,Henry,13,91.9000,34.2000,Right Foot,Open Play,Regular Play,None,Off T,0,0,0.0122,0.0256
+2003-12-20,Bolton Wanderers,Arsenal,Bolton Wanderers,Émerson Augusto Thome,16,103.4000,36.0000,Right Foot,Open Play,From Corner,Corner,Blocked,0,0,0.0169,0.0263
+2003-12-20,Bolton Wanderers,Arsenal,Bolton Wanderers,Youri Djorkaeff,23,107.7000,41.1000,Right Foot,Open Play,Regular Play,Pass,Off T,0,0,0.1762,0.2244
+2003-12-20,Bolton Wanderers,Arsenal,Arsenal,Ljungberg,27,86.9000,46.6000,Right Foot,Open Play,From Throw In,Pass,Blocked,0,0,0.0072,0.0184
+2003-12-20,Bolton Wanderers,Arsenal,Arsenal,Bergkamp,29,99.9000,47.7000,Right Foot,Open Play,From Throw In,Through Ball,Off T,0,0,0.1788,0.1125
+2003-12-20,Bolton Wanderers,Arsenal,Bolton Wanderers,Kevin Nolan,30,112.1000,53.8000,Right Foot,Open Play,From Free Kick,Pass,Saved,0,0,0.0366,0.0665
+2003-12-20,Bolton Wanderers,Arsenal,Bolton Wanderers,Kevin Cyril Davies,31,108.7000,39.6000,Left Foot,Open Play,From Corner,Cut Back,Wayward,0,0,0.1941,0.1176
+2003-12-20,Bolton Wanderers,Arsenal,Bolton Wanderers,"Augustine Azuka ""Jay-Jay"" Okocha",33,91.2000,48.8000,Right Foot,Free Kick,From Free Kick,None,Blocked,0,0,0.0751,0.0398
+2003-12-20,Bolton Wanderers,Arsenal,Bolton Wanderers,Per Frandsen,44,89.2000,37.0000,Right Foot,Open Play,From Throw In,Pass,Off T,0,0,0.0109,0.0161
+2003-12-20,Bolton Wanderers,Arsenal,Arsenal,Ljungberg,45,108.9000,45.3000,Head,Open Play,Regular Play,Cross,Off T,0,0,0.0848,0.0950
+2003-12-20,Bolton Wanderers,Arsenal,Bolton Wanderers,Kevin Cyril Davies,46,96.1000,38.6000,Left Foot,Open Play,Regular Play,None,Off T,0,0,0.0228,0.0494
+2003-12-20,Bolton Wanderers,Arsenal,Arsenal,Gilberto Silva,49,92.8000,43.9000,Right Foot,Open Play,Regular Play,Pass,Saved,0,0,0.0380,0.0319
+2003-12-20,Bolton Wanderers,Arsenal,Arsenal,Ljungberg,56,106.5000,45.6000,Left Foot,Open Play,From Counter,Pass,Saved,0,0,0.2644,0.2569
+2003-12-20,Bolton Wanderers,Arsenal,Arsenal,Pires,56,109.5000,37.7000,Right Foot,Open Play,From Counter,None,Goal,1,0,0.2466,0.2431
+2003-12-20,Bolton Wanderers,Arsenal,Bolton Wanderers,Youri Djorkaeff,57,99.7000,35.3000,Right Foot,Open Play,From Free Kick,Pass,Saved,0,0,0.0372,0.0437
+2003-12-20,Bolton Wanderers,Arsenal,Bolton Wanderers,"Augustine Azuka ""Jay-Jay"" Okocha",59,96.3000,33.5000,Right Foot,Free Kick,From Free Kick,None,Post,0,0,0.1039,0.0667
+2003-12-20,Bolton Wanderers,Arsenal,Bolton Wanderers,Ricardo Wayne Gardner,61,108.9000,21.1000,Left Foot,Open Play,From Free Kick,None,Saved,0,0,0.0281,0.0105
+2003-12-20,Bolton Wanderers,Arsenal,Bolton Wanderers,Youri Djorkaeff,65,109.6000,24.1000,Left Foot,Open Play,From Free Kick,Pass,Off T,0,0,0.0346,0.0398
+2003-12-20,Bolton Wanderers,Arsenal,Bolton Wanderers,"Augustine Azuka ""Jay-Jay"" Okocha",69,94.8000,30.1000,Right Foot,Open Play,From Corner,None,Off T,0,0,0.0173,0.0248
+2003-12-20,Bolton Wanderers,Arsenal,Bolton Wanderers,Per Frandsen,72,96.5000,46.5000,Left Foot,Open Play,From Free Kick,None,Blocked,0,0,0.0382,0.0374
+2003-12-20,Bolton Wanderers,Arsenal,Bolton Wanderers,Ricardo Wayne Gardner,73,93.4000,36.2000,Left Foot,Open Play,From Free Kick,Free Kick,Blocked,0,0,0.0286,0.0256
+2003-12-20,Bolton Wanderers,Arsenal,Bolton Wanderers,Nicky Hunt,77,94.4000,51.6000,Right Foot,Open Play,From Corner,Corner,Off T,0,0,0.0633,0.0196
+2003-12-20,Bolton Wanderers,Arsenal,Bolton Wanderers,Henrik Pedersen,82,101.0000,43.9000,Left Foot,Open Play,From Free Kick,None,Goal,1,0,0.0371,0.0629
+2003-12-20,Bolton Wanderers,Arsenal,Arsenal,Henry,89,102.7000,56.3000,Left Foot,Open Play,From Free Kick,Pass,Saved,0,0,0.0275,0.0282
+2003-12-26,Arsenal,Wolverhampton Wanderers,Wolverhampton Wanderers,Colin Cameron,0,91.5000,24.6000,Right Foot,Open Play,From Free Kick,Pass,Saved,0,0,0.0083,0.0082
+2003-12-26,Arsenal,Wolverhampton Wanderers,Arsenal,Henry,3,107.6000,28.7000,Left Foot,Open Play,From Throw In,Pass,Saved,0,0,0.0951,0.0642
+2003-12-26,Arsenal,Wolverhampton Wanderers,Arsenal,Henry,12,99.3000,57.4000,Right Foot,Free Kick,From Free Kick,None,Saved,0,0,0.0702,0.0388
+2003-12-26,Arsenal,Wolverhampton Wanderers,Arsenal,Ljungberg,16,107.9000,42.7000,Head,Open Play,From Throw In,Cross,Off T,0,0,0.0534,0.0872
+2003-12-26,Arsenal,Wolverhampton Wanderers,Arsenal,Henry,19,107.6000,36.3000,Right Foot,Open Play,Regular Play,Pass,Goal,1,0,0.2726,0.2081
+2003-12-26,Arsenal,Wolverhampton Wanderers,Arsenal,Bergkamp,21,100.5000,25.3000,Right Foot,Open Play,Regular Play,Pass,Saved,0,0,0.0157,0.0322
+2003-12-26,Arsenal,Wolverhampton Wanderers,Arsenal,Henry,27,81.4000,40.5000,Right Foot,Free Kick,From Free Kick,None,Post,0,0,0.0154,0.0069
+2003-12-26,Arsenal,Wolverhampton Wanderers,Wolverhampton Wanderers,Kenny Miller,32,100.6000,32.5000,Right Foot,Open Play,From Counter,Through Ball,Saved,0,0,0.3436,0.2673
+2003-12-26,Arsenal,Wolverhampton Wanderers,Arsenal,Parlour,34,87.0000,35.8000,Right Foot,Open Play,Regular Play,Pass,Saved,0,0,0.0085,0.0206
+2003-12-26,Arsenal,Wolverhampton Wanderers,Arsenal,Bergkamp,35,111.1000,28.9000,Right Foot,Open Play,From Counter,Pass,Saved,0,0,0.1420,0.0820
+2003-12-26,Arsenal,Wolverhampton Wanderers,Wolverhampton Wanderers,Henri Camara,43,95.5000,41.2000,Right Foot,Open Play,From Corner,None,Blocked,0,0,0.0319,0.0239
+2003-12-26,Arsenal,Wolverhampton Wanderers,Wolverhampton Wanderers,Jody Craddock,43,110.5000,48.8000,Right Foot,Open Play,From Corner,None,Off T,0,0,0.2879,0.1979
+2003-12-26,Arsenal,Wolverhampton Wanderers,Arsenal,Pires,45,100.7000,27.7000,Right Foot,Open Play,From Corner,Pass,Blocked,0,0,0.0125,0.0343
+2003-12-26,Arsenal,Wolverhampton Wanderers,Wolverhampton Wanderers,Mark Kennedy,52,99.6000,56.6000,Left Foot,Open Play,From Free Kick,Free Kick,Blocked,0,0,0.0273,0.0215
+2003-12-26,Arsenal,Wolverhampton Wanderers,Arsenal,Bergkamp,58,101.6000,39.0000,Right Foot,Open Play,Regular Play,Pass,Off T,0,0,0.0790,0.0444
+2003-12-26,Arsenal,Wolverhampton Wanderers,Arsenal,Campbell,61,105.8000,39.0000,Right Foot,Open Play,From Corner,Pass,Off T,0,0,0.0806,0.0814
+2003-12-26,Arsenal,Wolverhampton Wanderers,Arsenal,Campbell,67,110.5000,45.4000,Left Foot,Open Play,From Corner,Corner,Off T,0,0,0.0874,0.0724
+2003-12-26,Arsenal,Wolverhampton Wanderers,Wolverhampton Wanderers,Paul Ince,75,98.8000,30.5000,Left Foot,Open Play,From Free Kick,Pass,Off T,0,0,0.0494,0.0763
+2003-12-26,Arsenal,Wolverhampton Wanderers,Arsenal,Bergkamp,80,108.1000,52.6000,Right Foot,Open Play,From Free Kick,Pass,Saved,0,0,0.0779,0.0733
+2003-12-26,Arsenal,Wolverhampton Wanderers,Arsenal,Aliadière,82,116.3000,27.3000,Left Foot,Open Play,From Free Kick,Pass,Blocked,0,0,0.0639,0.0279
+2003-12-26,Arsenal,Wolverhampton Wanderers,Arsenal,Edu,85,92.5000,41.9000,Left Foot,Open Play,From Counter,Pass,Blocked,0,0,0.0260,0.0323
+2003-12-26,Arsenal,Wolverhampton Wanderers,Arsenal,Henry,88,108.7000,26.9000,Left Foot,Open Play,From Counter,Through Ball,Goal,1,0,0.1461,0.1062
+2003-12-26,Arsenal,Wolverhampton Wanderers,Wolverhampton Wanderers,Lee Naylor,90,83.9000,43.8000,Left Foot,Free Kick,From Free Kick,None,Off T,0,0,0.0308,0.0112
+2003-12-29,Southampton,Arsenal,Arsenal,Henry,2,89.0000,32.7000,Right Foot,Open Play,From Throw In,Pass,Blocked,0,0,0.0104,0.0229
+2003-12-29,Southampton,Arsenal,Arsenal,Touré,4,103.0000,52.5000,Right Foot,Open Play,Regular Play,None,Blocked,0,0,0.0412,0.0355
+2003-12-29,Southampton,Arsenal,Arsenal,Parlour,6,90.9000,51.2000,Right Foot,Open Play,From Throw In,None,Off T,0,0,0.0084,0.0186
+2003-12-29,Southampton,Arsenal,Southampton,Kevin Phillips,12,108.4000,60.9000,Right Foot,Open Play,Regular Play,Pass,Saved,0,0,0.0234,0.0078
+2003-12-29,Southampton,Arsenal,Arsenal,Henry,13,99.2000,23.3000,Left Foot,Open Play,From Counter,Pass,Saved,0,0,0.0272,0.0272
+2003-12-29,Southampton,Arsenal,Arsenal,Bergkamp,14,116.7000,47.6000,Head,Open Play,From Corner,Cross,Off T,0,0,0.1345,0.1859
+2003-12-29,Southampton,Arsenal,Arsenal,Parlour,18,88.5000,30.6000,Right Foot,Open Play,From Throw In,None,Saved,0,0,0.0119,0.0198
+2003-12-29,Southampton,Arsenal,Arsenal,Pires,19,100.7000,53.3000,Right Foot,Open Play,Regular Play,Pass,Saved,0,0,0.0396,0.0355
+2003-12-29,Southampton,Arsenal,Southampton,David Prutton,26,87.7000,42.5000,Right Foot,Open Play,Regular Play,Pass,Blocked,0,0,0.0106,0.0172
+2003-12-29,Southampton,Arsenal,Southampton,Danny Higginbotham,28,88.1000,40.2000,Left Foot,Open Play,From Corner,None,Off T,0,0,0.0098,0.0122
+2003-12-29,Southampton,Arsenal,Southampton,Léandre Griffit,32,89.3000,28.4000,Right Foot,Open Play,Regular Play,None,Off T,0,0,0.0080,0.0174
+2003-12-29,Southampton,Arsenal,Arsenal,Henry,33,94.0000,26.2000,Right Foot,Open Play,From Goal Kick,None,Off T,0,0,0.0120,0.0241
+2003-12-29,Southampton,Arsenal,Arsenal,Pires,34,107.5000,29.3000,Left Foot,Open Play,From Throw In,Through Ball,Goal,1,0,0.2412,0.1586
+2003-12-29,Southampton,Arsenal,Arsenal,Henry,41,98.8000,27.4000,Right Foot,Open Play,From Throw In,Pass,Off T,0,0,0.0260,0.0379
+2003-12-29,Southampton,Arsenal,Southampton,Kevin Phillips,43,108.2000,29.6000,Head,Open Play,Regular Play,Pass,Off T,0,0,0.0196,0.0776
+2003-12-29,Southampton,Arsenal,Arsenal,Henry,50,88.1000,50.2000,Right Foot,Free Kick,From Free Kick,None,Off T,0,0,0.0638,0.0243
+2003-12-29,Southampton,Arsenal,Arsenal,Ljungberg,53,112.8000,52.2000,Right Foot,Open Play,From Throw In,None,Saved,0,0,0.0738,0.1037
+2003-12-29,Southampton,Arsenal,Arsenal,Henry,60,91.7000,24.9000,Right Foot,Open Play,From Free Kick,Free Kick,Off T,0,0,0.0060,0.0123
+2003-12-29,Southampton,Arsenal,Arsenal,Ljungberg,66,100.3000,58.0000,Left Foot,Open Play,Regular Play,Pass,Saved,0,0,0.1521,0.0538
+2003-12-29,Southampton,Arsenal,Arsenal,Henry,75,95.1000,29.5000,Right Foot,Open Play,From Goal Kick,Pass,Off T,0,0,0.0188,0.0277
+2003-12-29,Southampton,Arsenal,Arsenal,Edu,81,89.5000,51.7000,Left Foot,Open Play,From Throw In,Pass,Off T,0,0,0.0139,0.0233
+2003-12-29,Southampton,Arsenal,Arsenal,Henry,82,99.5000,24.9000,Right Foot,Open Play,Regular Play,Pass,Saved,0,0,0.0219,0.0270
+2004-01-07,Everton,Arsenal,Arsenal,Kanu,1,90.6000,48.5000,Right Foot,Open Play,Regular Play,Pass,Saved,0,0,0.0142,0.0206
+2004-01-07,Everton,Arsenal,Arsenal,Ljungberg,2,109.3000,44.6000,Right Foot,Open Play,Regular Play,Cross,Wayward,0,0,0.0724,0.0943
+2004-01-07,Everton,Arsenal,Arsenal,Kanu,28,109.5000,32.5000,Left Foot,Open Play,From Throw In,Through Ball,Goal,1,0,0.6164,0.4963
+2004-01-07,Everton,Arsenal,Arsenal,Ljungberg,34,118.5000,34.7000,Head,Open Play,Regular Play,None,Off T,0,0,0.1183,0.1806
+2004-01-07,Everton,Arsenal,Everton,Wayne Mark Rooney,37,115.0000,39.1000,Head,Open Play,Regular Play,Cross,Off T,0,0,0.4242,0.3270
+2004-01-07,Everton,Arsenal,Everton,Wayne Mark Rooney,38,93.5000,54.5000,Right Foot,Open Play,Regular Play,Pass,Blocked,0,0,0.0110,0.0234
+2004-01-07,Everton,Arsenal,Arsenal,Henry,40,86.4000,52.4000,Right Foot,Free Kick,From Free Kick,None,Blocked,0,0,0.0241,0.0070
+2004-01-07,Everton,Arsenal,Arsenal,Henry,45,60.1000,41.5000,Right Foot,Open Play,From Kick Off,Pass,Off T,0,0,0.0051,0.0046
+2004-01-07,Everton,Arsenal,Everton,Lee Carsley,46,91.9000,22.7000,Right Foot,Open Play,From Corner,None,Blocked,0,0,0.0094,0.0054
+2004-01-07,Everton,Arsenal,Everton,Wayne Mark Rooney,50,96.6000,22.2000,Right Foot,Open Play,Regular Play,Pass,Blocked,0,0,0.0106,0.0078
+2004-01-07,Everton,Arsenal,Arsenal,Henry,52,85.7000,31.4000,Right Foot,Free Kick,From Free Kick,None,Saved,0,0,0.0404,0.0106
+2004-01-07,Everton,Arsenal,Everton,Wayne Mark Rooney,53,93.0000,25.8000,Right Foot,Free Kick,From Free Kick,None,Blocked,0,0,0.0346,0.0310
+2004-01-07,Everton,Arsenal,Everton,Wayne Mark Rooney,55,100.3000,30.6000,Right Foot,Free Kick,From Free Kick,None,Saved,0,0,0.1046,0.0777
+2004-01-07,Everton,Arsenal,Everton,Alan Stubbs,65,103.3000,33.2000,Left Foot,Open Play,From Free Kick,None,Blocked,0,0,0.0355,0.0511
+2004-01-07,Everton,Arsenal,Arsenal,Pires,69,98.3000,31.8000,Right Foot,Open Play,Regular Play,Pass,Off T,0,0,0.0511,0.0376
+2004-01-07,Everton,Arsenal,Everton,Francis Jeffers,74,106.4000,54.4000,Right Foot,Open Play,Regular Play,None,Saved,0,0,0.0342,0.0658
+2004-01-07,Everton,Arsenal,Everton,Tomasz Radziński,74,110.1000,30.1000,Left Foot,Open Play,Regular Play,None,Goal,1,0,0.1984,0.2676
+2004-01-07,Everton,Arsenal,Arsenal,Henry,77,106.6000,35.1000,Head,Open Play,From Free Kick,Cross,Off T,0,0,0.0167,0.0451
+2004-01-07,Everton,Arsenal,Everton,Tobias Linderoth,78,96.9000,43.9000,Right Foot,Open Play,From Throw In,Pass,Off T,0,0,0.0519,0.0424
+2004-01-07,Everton,Arsenal,Everton,Francis Jeffers,83,105.8000,37.2000,Right Foot,Open Play,From Throw In,Pass,Saved,0,0,0.0797,0.0550
+2004-01-07,Everton,Arsenal,Arsenal,Ljungberg,84,110.8000,51.3000,Right Foot,Open Play,Regular Play,Pass,Blocked,0,0,0.1249,0.1333
+2004-01-07,Everton,Arsenal,Arsenal,Edu,84,102.9000,27.2000,Left Foot,Open Play,From Corner,Pass,Off T,0,0,0.0258,0.0263
+2004-01-07,Everton,Arsenal,Everton,Alan Stubbs,92,83.3000,39.5000,Right Foot,Free Kick,From Free Kick,None,Blocked,0,0,0.0293,0.0076
+2004-01-10,Arsenal,Middlesbrough,Arsenal,Aliadière,0,107.8000,53.2000,Right Foot,Open Play,From Goal Kick,Pass,Saved,0,0,0.0811,0.1229
+2004-01-10,Arsenal,Middlesbrough,Arsenal,Henry,2,106.1000,27.9000,Right Foot,Open Play,From Free Kick,None,Saved,0,0,0.0868,0.0811
+2004-01-10,Arsenal,Middlesbrough,Arsenal,Vieira,3,113.5000,42.5000,Head,Open Play,From Corner,Corner,Off T,0,0,0.0415,0.1087
+2004-01-10,Arsenal,Middlesbrough,Arsenal,Henry,5,93.2000,23.0000,Right Foot,Open Play,Regular Play,None,Saved,0,0,0.0175,0.0099
+2004-01-10,Arsenal,Middlesbrough,Arsenal,Pires,10,101.3000,19.9000,Right Foot,Open Play,From Throw In,None,Off T,0,0,0.0132,0.0094
+2004-01-10,Arsenal,Middlesbrough,Middlesbrough,Dorival Guidoni Júnior,11,81.5000,37.4000,Right Foot,Open Play,Regular Play,Pass,Saved,0,0,0.0041,0.0064
+2004-01-10,Arsenal,Middlesbrough,Arsenal,Vieira,27,91.1000,38.5000,Right Foot,Open Play,From Free Kick,Pass,Off T,0,0,0.0189,0.0277
+2004-01-10,Arsenal,Middlesbrough,Arsenal,Ljungberg,30,102.0000,43.2000,Right Foot,Open Play,Regular Play,None,Saved,0,0,0.1111,0.1513
+2004-01-10,Arsenal,Middlesbrough,Arsenal,Pires,31,102.8000,27.4000,Right Foot,Open Play,From Counter,Pass,Off T,0,0,0.0404,0.0519
+2004-01-10,Arsenal,Middlesbrough,Middlesbrough,Boudewijn Zenden,32,90.6000,35.9000,Left Foot,Open Play,From Free Kick,Pass,Blocked,0,0,0.0106,0.0214
+2004-01-10,Arsenal,Middlesbrough,Arsenal,Gilberto Silva,32,100.8000,44.6000,Left Foot,Open Play,Regular Play,Pass,Blocked,0,0,0.0379,0.0458
+2004-01-10,Arsenal,Middlesbrough,Arsenal,Henry,37,108.0000,40.1000,Right Foot,Penalty,Other,None,Goal,1,1,0.7405,0.7835
+2004-01-10,Arsenal,Middlesbrough,Arsenal,Henry,40,96.1000,32.6000,Left Foot,Open Play,Regular Play,None,Blocked,0,0,0.0252,0.0279
+2004-01-10,Arsenal,Middlesbrough,Arsenal,Lauren,40,102.0000,57.0000,Left Foot,Open Play,Regular Play,None,Off T,0,0,0.0161,0.0255
+2004-01-10,Arsenal,Middlesbrough,Arsenal,Henry,42,88.1000,29.5000,Right Foot,Free Kick,From Free Kick,None,Post,0,0,0.0261,0.0172
+2004-01-10,Arsenal,Middlesbrough,Arsenal,Henry,46,100.3000,26.1000,Right Foot,Free Kick,From Free Kick,None,Blocked,0,0,0.0978,0.0604
+2004-01-10,Arsenal,Middlesbrough,Middlesbrough,Boudewijn Zenden,49,100.0000,47.9000,Right Foot,Open Play,From Throw In,None,Off T,0,0,0.0146,0.0344
+2004-01-10,Arsenal,Middlesbrough,Arsenal,Ljungberg,52,98.5000,50.1000,Right Foot,Open Play,From Corner,None,Blocked,0,0,0.0170,0.0245
+2004-01-10,Arsenal,Middlesbrough,Arsenal,Pires,56,106.7000,35.4000,Right Foot,Open Play,Regular Play,None,Goal,1,0,0.2195,0.2393
+2004-01-10,Arsenal,Middlesbrough,Arsenal,Ljungberg,67,108.2000,50.3000,Right Foot,Open Play,From Free Kick,Pass,Goal,1,0,0.0806,0.1307
+2004-01-10,Arsenal,Middlesbrough,Middlesbrough,Boudewijn Zenden,69,105.8000,16.1000,Left Foot,Open Play,From Kick Off,Pass,Off T,0,0,0.0103,0.0057
+2004-01-10,Arsenal,Middlesbrough,Arsenal,Henry,76,108.6000,50.1000,Head,Open Play,Regular Play,None,Saved,0,0,0.0228,0.0438
+2004-01-10,Arsenal,Middlesbrough,Arsenal,Edu,78,83.3000,60.0000,Left Foot,Free Kick,From Free Kick,None,Off T,0,0,0.0873,0.0062
+2004-01-10,Arsenal,Middlesbrough,Middlesbrough,Massimo Maccarone,85,108.0000,40.1000,Right Foot,Penalty,Other,None,Goal,1,1,0.7405,0.7835
+2004-01-10,Arsenal,Middlesbrough,Middlesbrough,Franck Queudrue,86,113.6000,38.1000,Head,Open Play,From Corner,Corner,Saved,0,0,0.1015,0.0977
+2004-01-10,Arsenal,Middlesbrough,Arsenal,Edu,87,103.4000,29.3000,Left Foot,Open Play,From Keeper,Cross,Blocked,0,0,0.0489,0.0662
+2004-01-10,Arsenal,Middlesbrough,Arsenal,Henry,88,89.0000,22.1000,Right Foot,Free Kick,From Free Kick,None,Saved,0,0,0.0549,0.0066
+2004-01-10,Arsenal,Middlesbrough,Arsenal,Henry,90,86.3000,43.7000,Right Foot,Free Kick,From Free Kick,None,Off T,0,0,0.0308,0.0234
+2004-01-18,Aston Villa,Arsenal,Aston Villa,Thomas Hitzlsperger,7,88.4000,56.6000,Right Foot,Open Play,Regular Play,Pass,Off T,0,0,0.0131,0.0062
+2004-01-18,Aston Villa,Arsenal,Arsenal,Pires,13,99.8000,62.4000,Right Foot,Open Play,From Free Kick,None,Saved,0,0,0.0253,0.0075
+2004-01-18,Aston Villa,Arsenal,Arsenal,Pires,15,88.5000,46.7000,Right Foot,Open Play,From Corner,Pass,Saved,0,0,0.0070,0.0216
+2004-01-18,Aston Villa,Arsenal,Arsenal,Henry,17,110.4000,51.8000,Right Foot,Open Play,Regular Play,None,Blocked,0,0,0.0452,0.1008
+2004-01-18,Aston Villa,Arsenal,Aston Villa,Juan Pablo Ángel Arango,20,102.0000,53.5000,Right Foot,Open Play,Regular Play,Pass,Off T,0,0,0.2176,0.1855
+2004-01-18,Aston Villa,Arsenal,Aston Villa,Marcus Allbäck,24,107.5000,42.7000,Right Foot,Open Play,From Goal Kick,Cross,Off T,0,0,0.1637,0.1102
+2004-01-18,Aston Villa,Arsenal,Arsenal,Henry,28,97.4000,38.3000,Right Foot,Free Kick,From Free Kick,None,Goal,1,0,0.0781,0.0906
+2004-01-18,Aston Villa,Arsenal,Arsenal,Henry,31,104.6000,23.4000,Left Foot,Open Play,From Free Kick,Free Kick,Saved,0,0,0.0175,0.0219
+2004-01-18,Aston Villa,Arsenal,Arsenal,Vieira,36,84.2000,40.3000,Right Foot,Open Play,Regular Play,Pass,Blocked,0,0,0.0091,0.0133
+2004-01-18,Aston Villa,Arsenal,Aston Villa,Juan Pablo Ángel Arango,46,107.8000,19.1000,Right Foot,Open Play,From Free Kick,Pass,Saved,0,0,0.0229,0.0068
+2004-01-18,Aston Villa,Arsenal,Arsenal,Henry,48,100.7000,29.7000,Right Foot,Open Play,From Goal Kick,Pass,Saved,0,0,0.0432,0.0654
+2004-01-18,Aston Villa,Arsenal,Aston Villa,Juan Pablo Ángel Arango,50,95.2000,22.5000,Right Foot,Free Kick,From Free Kick,None,Off T,0,0,0.0689,0.0092
+2004-01-18,Aston Villa,Arsenal,Arsenal,Henry,52,108.1000,40.1000,Right Foot,Penalty,Other,None,Goal,1,1,0.7405,0.7835
+2004-01-18,Aston Villa,Arsenal,Arsenal,Ljungberg,56,112.5000,35.8000,Right Foot,Open Play,From Goal Kick,Cross,Off T,0,0,0.3784,0.2471
+2004-01-18,Aston Villa,Arsenal,Aston Villa,Thomas Hitzlsperger,57,94.9000,65.1000,Left Foot,Open Play,From Throw In,Throw-in,Blocked,0,0,0.0328,0.0070
+2004-01-18,Aston Villa,Arsenal,Aston Villa,Marcus Allbäck,62,112.2000,33.6000,Left Foot,Open Play,Regular Play,Cross,Off T,0,0,0.1010,0.0868
+2004-01-18,Aston Villa,Arsenal,Aston Villa,Gareth Barry,68,108.0000,46.7000,Head,Open Play,Regular Play,Cross,Off T,0,0,0.0192,0.0281
+2004-01-18,Aston Villa,Arsenal,Arsenal,Cole,73,76.7000,19.3000,Left Foot,Free Kick,From Free Kick,None,Off T,0,0,0.0397,0.0053
+2004-01-18,Aston Villa,Arsenal,Arsenal,Pires,74,103.3000,29.5000,Right Foot,Open Play,From Free Kick,Pass,Off T,0,0,0.0807,0.0765
+2004-01-18,Aston Villa,Arsenal,Aston Villa,Thomas Hitzlsperger,77,95.8000,54.3000,Left Foot,Open Play,From Free Kick,Pass,Off T,0,0,0.0188,0.0213
+2004-01-18,Aston Villa,Arsenal,Arsenal,Parlour,78,98.9000,21.7000,Right Foot,Open Play,Regular Play,Pass,Off T,0,0,0.0229,0.0121
+2004-01-18,Aston Villa,Arsenal,Aston Villa,Peter Whittingham,80,91.4000,31.9000,Left Foot,Open Play,Regular Play,None,Blocked,0,0,0.0072,0.0151
+2004-01-18,Aston Villa,Arsenal,Aston Villa,Olof Mellberg,87,108.1000,47.4000,Head,Open Play,From Free Kick,Free Kick,Off T,0,0,0.0174,0.0242
+2004-01-18,Aston Villa,Arsenal,Arsenal,Touré,88,90.4000,50.1000,Right Foot,Open Play,From Counter,Pass,Saved,0,0,0.0157,0.0406
+2004-01-18,Aston Villa,Arsenal,Aston Villa,Juan Pablo Ángel Arango,89,111.0000,43.6000,Head,Open Play,Regular Play,Cross,Saved,0,0,0.0914,0.1060
+2004-01-18,Aston Villa,Arsenal,Aston Villa,Juan Pablo Ángel Arango,90,95.5000,52.0000,Right Foot,Free Kick,From Free Kick,None,Blocked,0,0,0.0615,0.0439
+2004-01-18,Aston Villa,Arsenal,Arsenal,Henry,91,98.5000,52.1000,Left Foot,Open Play,From Keeper,Pass,Saved,0,0,0.0415,0.0343
+2004-02-01,Arsenal,Manchester City,Arsenal,Parlour,4,96.7000,42.6000,Right Foot,Open Play,From Free Kick,None,Blocked,0,0,0.0465,0.0397
+2004-02-01,Arsenal,Manchester City,Arsenal,Gilberto Silva,8,91.5000,30.5000,Left Foot,Open Play,From Throw In,Pass,Blocked,0,0,0.0137,0.0218
+2004-02-01,Arsenal,Manchester City,Arsenal,Henry,9,113.5000,45.3000,Left Foot,Open Play,From Throw In,Cut Back,Post,0,0,0.5035,0.6323
+2004-02-01,Arsenal,Manchester City,Manchester City,Joey Barton,13,95.9000,36.4000,Left Foot,Open Play,From Throw In,Pass,Blocked,0,0,0.0426,0.0419
+2004-02-01,Arsenal,Manchester City,Manchester City,Joey Barton,17,88.9000,37.7000,Right Foot,Open Play,Regular Play,None,Blocked,0,0,0.0108,0.0216
+2004-02-01,Arsenal,Manchester City,Manchester City,Michael Tarnat,18,82.0000,24.8000,Left Foot,Open Play,Regular Play,Pass,Off T,0,0,0.0125,0.0058
+2004-02-01,Arsenal,Manchester City,Manchester City,Nicolas Anelka,21,103.6000,46.5000,Left Foot,Open Play,Regular Play,Pass,Saved,0,0,0.0867,0.0726
+2004-02-01,Arsenal,Manchester City,Arsenal,Gilberto Silva,30,113.9000,26.1000,Left Foot,Open Play,Regular Play,Pass,Wayward,0,0,0.1081,0.0628
+2004-02-01,Arsenal,Manchester City,Arsenal,Lauren,37,98.0000,55.1000,Right Foot,Open Play,Regular Play,Pass,Blocked,0,0,0.0178,0.0241
+2004-02-01,Arsenal,Manchester City,Arsenal,Pires,41,99.3000,20.7000,Right Foot,Open Play,From Throw In,Pass,Saved,0,0,0.0192,0.0081
+2004-02-01,Arsenal,Manchester City,Arsenal,Bergkamp,50,100.6000,40.1000,Right Foot,Open Play,From Free Kick,Pass,Saved,0,0,0.1229,0.0990
+2004-02-01,Arsenal,Manchester City,Arsenal,Cole,51,87.0000,28.4000,Left Foot,Open Play,Regular Play,None,Off T,0,0,0.0371,0.0216
+2004-02-01,Arsenal,Manchester City,Manchester City,Jihai Sun,52,93.3000,41.8000,Left Foot,Open Play,From Free Kick,Pass,Saved,0,0,0.0333,0.0389
+2004-02-01,Arsenal,Manchester City,Manchester City,Paul Bosvelt,61,107.0000,57.9000,Right Foot,Open Play,From Throw In,None,Blocked,0,0,0.0225,0.0087
+2004-02-01,Arsenal,Manchester City,Manchester City,Richard Dunne,61,106.1000,47.7000,Head,Open Play,From Free Kick,Free Kick,Saved,0,0,0.0156,0.0510
+2004-02-01,Arsenal,Manchester City,Manchester City,Sylvain Distin,63,108.8000,43.3000,Head,Open Play,From Free Kick,Free Kick,Saved,0,0,0.0299,0.0506
+2004-02-01,Arsenal,Manchester City,Arsenal,Pires,70,105.3000,46.1000,Right Foot,Open Play,From Free Kick,None,Blocked,0,0,0.0823,0.1564
+2004-02-01,Arsenal,Manchester City,Arsenal,Edu,70,86.6000,40.4000,Left Foot,Open Play,From Free Kick,None,Off T,0,0,0.0161,0.0185
+2004-02-01,Arsenal,Manchester City,Arsenal,Henry,73,92.2000,39.5000,Left Foot,Open Play,From Throw In,Pass,Saved,0,0,0.0188,0.0322
+2004-02-01,Arsenal,Manchester City,Manchester City,Nicolas Anelka,74,105.5000,32.2000,Left Foot,Open Play,Regular Play,Pass,Blocked,0,0,0.2792,0.1398
+2004-02-01,Arsenal,Manchester City,Arsenal,Reyes,78,101.3000,48.7000,Right Foot,Open Play,From Counter,Through Ball,Saved,0,0,0.3828,0.2033
+2004-02-01,Arsenal,Manchester City,Arsenal,Henry,78,110.6000,40.1000,Right Foot,Open Play,Regular Play,None,Saved,0,0,0.3537,0.2735
+2004-02-01,Arsenal,Manchester City,Manchester City,Nicolas Anelka,79,98.7000,55.9000,Left Foot,Open Play,From Free Kick,Pass,Saved,0,0,0.0201,0.0252
+2004-02-01,Arsenal,Manchester City,Manchester City,Robbie Fowler,80,105.3000,60.6000,Left Foot,Open Play,From Corner,Pass,Saved,0,0,0.0382,0.0094
+2004-02-01,Arsenal,Manchester City,Arsenal,Henry,82,98.9000,23.0000,Right Foot,Open Play,From Throw In,Pass,Goal,1,0,0.0177,0.0227
+2004-02-01,Arsenal,Manchester City,Manchester City,Sylvain Distin,86,113.0000,32.3000,Head,Open Play,From Free Kick,Free Kick,Wayward,0,0,0.0299,0.0436
+2004-02-01,Arsenal,Manchester City,Manchester City,Steve McManaman,86,112.0000,55.2000,Right Foot,Open Play,From Free Kick,None,Blocked,0,0,0.0165,0.0171
+2004-02-01,Arsenal,Manchester City,Manchester City,Michael Tarnat,87,107.9000,62.1000,Left Foot,Free Kick,From Free Kick,None,Blocked,0,0,0.1064,0.0080
+2004-02-01,Arsenal,Manchester City,Manchester City,Nicolas Anelka,88,109.8000,33.8000,Left Foot,Open Play,From Free Kick,Cross,Goal,1,0,0.6767,0.7648
+2004-02-07,Wolverhampton Wanderers,Arsenal,Arsenal,Bergkamp,8,104.4000,34.8000,Right Foot,Open Play,From Throw In,Pass,Goal,1,0,0.1804,0.1939
+2004-02-07,Wolverhampton Wanderers,Arsenal,Arsenal,Henry,12,107.2000,18.1000,Right Foot,Open Play,From Throw In,Pass,Saved,0,0,0.0245,0.0079
+2004-02-07,Wolverhampton Wanderers,Arsenal,Arsenal,Gilberto Silva,12,109.1000,50.3000,Right Foot,Open Play,From Throw In,Pass,Off T,0,0,0.0726,0.1256
+2004-02-07,Wolverhampton Wanderers,Arsenal,Wolverhampton Wanderers,Paul Butler,13,113.9000,47.8000,Head,Open Play,From Free Kick,Free Kick,Off T,0,0,0.0447,0.0652
+2004-02-07,Wolverhampton Wanderers,Arsenal,Wolverhampton Wanderers,Denis Irwin,20,94.2000,32.9000,Right Foot,Free Kick,From Free Kick,None,Off T,0,0,0.0816,0.0584
+2004-02-07,Wolverhampton Wanderers,Arsenal,Arsenal,Campbell,21,109.1000,39.3000,Head,Open Play,From Corner,Corner,Off T,0,0,0.0320,0.0439
+2004-02-07,Wolverhampton Wanderers,Arsenal,Wolverhampton Wanderers,Ioan Viorel Ganea,25,106.9000,40.7000,Right Foot,Open Play,From Corner,Pass,Goal,1,0,0.0966,0.0852
+2004-02-07,Wolverhampton Wanderers,Arsenal,Arsenal,Bergkamp,36,91.7000,39.9000,Left Foot,Open Play,From Corner,None,Saved,0,0,0.0095,0.0188
+2004-02-07,Wolverhampton Wanderers,Arsenal,Wolverhampton Wanderers,Carl Cort,39,105.8000,26.3000,Right Foot,Open Play,From Goal Kick,Pass,Saved,0,0,0.0356,0.0515
+2004-02-07,Wolverhampton Wanderers,Arsenal,Wolverhampton Wanderers,Ioan Viorel Ganea,43,107.4000,42.5000,Right Foot,Open Play,From Free Kick,Pass,Blocked,0,0,0.2872,0.2564
+2004-02-07,Wolverhampton Wanderers,Arsenal,Wolverhampton Wanderers,Kenny Miller,44,93.8000,51.4000,Right Foot,Open Play,Regular Play,Pass,Off T,0,0,0.0204,0.0275
+2004-02-07,Wolverhampton Wanderers,Arsenal,Arsenal,Bergkamp,45,109.6000,50.3000,Right Foot,Open Play,From Goal Kick,Pass,Saved,0,0,0.2177,0.1471
+2004-02-07,Wolverhampton Wanderers,Arsenal,Wolverhampton Wanderers,Lee Naylor,47,89.2000,45.3000,Left Foot,Free Kick,From Free Kick,None,Off T,0,0,0.0303,0.0386
+2004-02-07,Wolverhampton Wanderers,Arsenal,Wolverhampton Wanderers,Denis Irwin,50,90.8000,34.6000,Right Foot,Free Kick,From Free Kick,None,Off T,0,0,0.0416,0.0461
+2004-02-07,Wolverhampton Wanderers,Arsenal,Arsenal,Edu,52,100.3000,30.5000,Left Foot,Open Play,From Throw In,Pass,Off T,0,0,0.0295,0.0360
+2004-02-07,Wolverhampton Wanderers,Arsenal,Arsenal,Henry,57,106.5000,49.2000,Right Foot,Open Play,Regular Play,Through Ball,Goal,1,0,0.2794,0.3162
+2004-02-07,Wolverhampton Wanderers,Arsenal,Arsenal,Henry,59,94.5000,28.8000,Right Foot,Open Play,Regular Play,Pass,Saved,0,0,0.0236,0.0187
+2004-02-07,Wolverhampton Wanderers,Arsenal,Arsenal,Touré,62,117.6000,39.3000,Head,Open Play,From Corner,Pass,Goal,1,0,0.8491,0.8513
+2004-02-07,Wolverhampton Wanderers,Arsenal,Wolverhampton Wanderers,Mark Kennedy,64,99.6000,29.9000,Left Foot,Open Play,Regular Play,Pass,Blocked,0,0,0.0289,0.0267
+2004-02-07,Wolverhampton Wanderers,Arsenal,Wolverhampton Wanderers,Denis Irwin,72,88.9000,52.7000,Right Foot,Open Play,From Keeper,Pass,Blocked,0,0,0.0240,0.0135
+2004-02-07,Wolverhampton Wanderers,Arsenal,Arsenal,Cole,75,111.3000,27.3000,Left Foot,Open Play,From Throw In,Pass,Off T,0,0,0.1347,0.1029
+2004-02-07,Wolverhampton Wanderers,Arsenal,Wolverhampton Wanderers,Kenny Miller,82,82.1000,40.8000,Right Foot,Open Play,From Free Kick,Pass,Off T,0,0,0.0088,0.0057
+2004-02-07,Wolverhampton Wanderers,Arsenal,Wolverhampton Wanderers,Alex Rae,85,92.3000,48.9000,Right Foot,Open Play,Regular Play,Pass,Blocked,0,0,0.0071,0.0214
+2004-02-07,Wolverhampton Wanderers,Arsenal,Wolverhampton Wanderers,Ioan Viorel Ganea,88,88.5000,59.2000,Right Foot,Open Play,Regular Play,Pass,Off T,0,0,0.0111,0.0055
+2004-02-10,Arsenal,Southampton,Arsenal,Pires,2,109.8000,32.9000,Right Foot,Open Play,From Throw In,Cross,Saved,0,0,0.0567,0.0795
+2004-02-10,Arsenal,Southampton,Arsenal,Pires,2,102.4000,27.9000,Right Foot,Open Play,From Counter,Pass,Saved,0,0,0.0721,0.0883
+2004-02-10,Arsenal,Southampton,Southampton,Kevin Phillips,7,106.9000,32.0000,Right Foot,Open Play,From Corner,None,Blocked,0,0,0.0414,0.0376
+2004-02-10,Arsenal,Southampton,Southampton,Rory Delap,7,114.5000,47.9000,Head,Open Play,From Corner,Corner,Blocked,0,0,0.0444,0.0644
+2004-02-10,Arsenal,Southampton,Southampton,Rory Delap,13,115.4000,47.7000,Head,Open Play,From Corner,Corner,Off T,0,0,0.0849,0.0851
+2004-02-10,Arsenal,Southampton,Southampton,Graeme Le Saux,14,93.9000,43.2000,Left Foot,Open Play,Regular Play,Pass,Blocked,0,0,0.0152,0.0202
+2004-02-10,Arsenal,Southampton,Southampton,Danny Higginbotham,14,116.8000,29.9000,Head,Open Play,From Corner,Corner,Off T,0,0,0.0074,0.0312
+2004-02-10,Arsenal,Southampton,Arsenal,Vieira,20,96.3000,39.3000,Right Foot,Open Play,From Throw In,Pass,Blocked,0,0,0.0261,0.0246
+2004-02-10,Arsenal,Southampton,Southampton,Graeme Le Saux,22,96.8000,31.3000,Left Foot,Open Play,Regular Play,Pass,Off T,0,0,0.0284,0.0446
+2004-02-10,Arsenal,Southampton,Arsenal,Henry,25,98.0000,27.2000,Left Foot,Open Play,Regular Play,Pass,Off T,0,0,0.0118,0.0294
+2004-02-10,Arsenal,Southampton,Southampton,Graeme Le Saux,30,83.0000,54.5000,Left Foot,Free Kick,From Free Kick,None,Saved,0,0,0.0470,0.0059
+2004-02-10,Arsenal,Southampton,Arsenal,Henry,30,111.9000,26.7000,Left Foot,Open Play,Regular Play,Pass,Goal,1,0,0.1447,0.1517
+2004-02-10,Arsenal,Southampton,Arsenal,Henry,39,95.6000,29.9000,Left Foot,Open Play,From Free Kick,None,Off T,0,0,0.0253,0.0304
+2004-02-10,Arsenal,Southampton,Southampton,Graeme Le Saux,40,98.5000,32.4000,Left Foot,Open Play,Regular Play,Pass,Off T,0,0,0.0392,0.0511
+2004-02-10,Arsenal,Southampton,Arsenal,Reyes,46,99.7000,27.0000,Left Foot,Open Play,From Free Kick,Pass,Off T,0,0,0.0135,0.0356
+2004-02-10,Arsenal,Southampton,Arsenal,Campbell,51,114.1000,39.4000,Head,Open Play,From Corner,Corner,Off T,0,0,0.0891,0.1426
+2004-02-10,Arsenal,Southampton,Southampton,Brett Ormerod,52,110.4000,48.5000,Right Foot,Open Play,Regular Play,Pass,Saved,0,0,0.3226,0.3549
+2004-02-10,Arsenal,Southampton,Southampton,Chris Baird,53,103.6000,37.5000,Right Foot,Open Play,From Throw In,None,Saved,0,0,0.0834,0.0612
+2004-02-10,Arsenal,Southampton,Arsenal,Reyes,56,97.1000,37.8000,Left Foot,Open Play,From Free Kick,None,Wayward,0,0,0.0359,0.0310
+2004-02-10,Arsenal,Southampton,Arsenal,Parlour,58,99.5000,48.8000,Right Foot,Open Play,From Corner,Corner,Off T,0,0,0.0508,0.0500
+2004-02-10,Arsenal,Southampton,Southampton,Brett Ormerod,64,107.6000,25.7000,Left Foot,Open Play,From Counter,None,Off T,0,0,0.0354,0.0601
+2004-02-10,Arsenal,Southampton,Arsenal,Gilberto Silva,71,93.3000,51.9000,Right Foot,Open Play,From Free Kick,Pass,Blocked,0,0,0.0099,0.0158
+2004-02-10,Arsenal,Southampton,Arsenal,Touré,71,113.3000,50.1000,Right Foot,Open Play,From Corner,Corner,Saved,0,0,0.1030,0.0624
+2004-02-10,Arsenal,Southampton,Southampton,Rory Delap,81,97.8000,42.0000,Right Foot,Open Play,Regular Play,None,Blocked,0,0,0.0258,0.0365
+2004-02-10,Arsenal,Southampton,Southampton,Michael Lennart Svensson,84,105.0000,42.0000,Head,Open Play,From Throw In,None,Wayward,0,0,0.0102,0.0290
+2004-02-10,Arsenal,Southampton,Arsenal,Henry,89,107.7000,29.4000,Right Foot,Open Play,From Keeper,Pass,Off T,0,0,0.1282,0.2427
+2004-02-10,Arsenal,Southampton,Arsenal,Gilberto Silva,92,109.5000,48.3000,Right Foot,Open Play,Regular Play,Cut Back,Wayward,0,0,0.2253,0.3002
+2004-02-10,Arsenal,Southampton,Arsenal,Henry,92,107.0000,36.2000,Right Foot,Open Play,Regular Play,None,Goal,1,0,0.2838,0.2615
+2004-02-21,Chelsea,Arsenal,Chelsea,Adrian Mutu,0,112.3000,35.3000,Head,Open Play,Regular Play,Cross,Wayward,0,0,0.0825,0.1235
+2004-02-21,Chelsea,Arsenal,Chelsea,Eiður Smári Guðjohnsen,0,115.6000,49.3000,Right Foot,Open Play,Regular Play,None,Goal,1,0,0.2756,0.2106
+2004-02-21,Chelsea,Arsenal,Chelsea,William Gallas,1,115.8000,52.2000,Right Foot,Open Play,From Corner,Corner,Off T,0,0,0.0258,0.0266
+2004-02-21,Chelsea,Arsenal,Arsenal,Henry,3,105.3000,30.3000,Right Foot,Open Play,From Corner,None,Blocked,0,0,0.0303,0.0463
+2004-02-21,Chelsea,Arsenal,Arsenal,Campbell,3,98.0000,40.7000,Left Foot,Open Play,From Corner,None,Saved,0,0,0.0433,0.0422
+2004-02-21,Chelsea,Arsenal,Chelsea,William Gallas,4,111.9000,41.2000,Head,Open Play,From Corner,Corner,Off T,0,0,0.0347,0.0793
+2004-02-21,Chelsea,Arsenal,Arsenal,Henry,11,110.6000,19.7000,Left Foot,Open Play,Regular Play,Pass,Off T,0,0,0.0145,0.0082
+2004-02-21,Chelsea,Arsenal,Arsenal,Vieira,14,107.0000,33.8000,Left Foot,Open Play,From Counter,Through Ball,Goal,1,0,0.3379,0.2842
+2004-02-21,Chelsea,Arsenal,Chelsea,Eiður Smári Guðjohnsen,16,118.5000,48.8000,Head,Open Play,Regular Play,Cross,Blocked,0,0,0.0255,0.0230
+2004-02-21,Chelsea,Arsenal,Chelsea,Mario Melchiot,17,117.0000,42.6000,Head,Open Play,From Corner,Corner,Off T,0,0,0.2272,0.3452
+2004-02-21,Chelsea,Arsenal,Arsenal,Edu,19,91.9000,40.5000,Left Foot,Open Play,From Throw In,None,Blocked,0,0,0.0243,0.0226
+2004-02-21,Chelsea,Arsenal,Arsenal,Edu,20,114.0000,47.6000,Left Foot,Open Play,From Corner,None,Goal,1,0,0.4903,0.3059
+2004-02-21,Chelsea,Arsenal,Arsenal,Bergkamp,25,99.1000,74.6000,Right Foot,Open Play,From Free Kick,Pass,Off T,0,0,0.0258,0.0114
+2004-02-21,Chelsea,Arsenal,Chelsea,John Terry,34,113.5000,30.1000,Left Foot,Open Play,From Corner,Through Ball,Saved,0,0,0.2314,0.2041
+2004-02-21,Chelsea,Arsenal,Chelsea,Claude Makélélé,35,101.2000,38.7000,Right Foot,Open Play,From Corner,Pass,Off T,0,0,0.0260,0.0505
+2004-02-21,Chelsea,Arsenal,Arsenal,Pires,42,97.0000,57.4000,Right Foot,Open Play,From Throw In,Pass,Blocked,0,0,0.0149,0.0196
+2004-02-21,Chelsea,Arsenal,Arsenal,Touré,43,110.7000,40.4000,Head,Open Play,From Corner,Corner,Blocked,0,0,0.0822,0.0673
+2004-02-21,Chelsea,Arsenal,Chelsea,Wayne Bridge,44,106.3000,33.7000,Left Foot,Open Play,From Throw In,None,Blocked,0,0,0.0547,0.0769
+2004-02-21,Chelsea,Arsenal,Chelsea,Scott Parker,45,94.4000,42.3000,Left Foot,Open Play,Regular Play,Pass,Saved,0,0,0.0201,0.0337
+2004-02-21,Chelsea,Arsenal,Chelsea,"Gérémi Sorele N""Djitap Fotso",46,113.1000,43.1000,Head,Open Play,From Corner,Corner,Off T,0,0,0.0808,0.0884
+2004-02-21,Chelsea,Arsenal,Chelsea,Claude Makélélé,47,89.3000,32.9000,Right Foot,Open Play,From Throw In,None,Blocked,0,0,0.0143,0.0188
+2004-02-21,Chelsea,Arsenal,Chelsea,Frank Lampard,52,98.0000,40.6000,Right Foot,Open Play,From Throw In,Pass,Off T,0,0,0.0618,0.0523
+2004-02-21,Chelsea,Arsenal,Chelsea,William Gallas,57,110.6000,40.9000,Right Foot,Open Play,From Free Kick,Free Kick,Off T,0,0,0.1746,0.1615
+2004-02-21,Chelsea,Arsenal,Chelsea,"Gérémi Sorele N""Djitap Fotso",61,86.6000,31.9000,Right Foot,Free Kick,From Free Kick,None,Blocked,0,0,0.0404,0.0161
+2004-02-21,Chelsea,Arsenal,Arsenal,Gilberto Silva,75,100.8000,53.7000,Right Foot,Open Play,From Throw In,Pass,Saved,0,0,0.0372,0.0566
+2004-02-21,Chelsea,Arsenal,Arsenal,Gilberto Silva,79,112.0000,51.5000,Right Foot,Open Play,From Free Kick,Free Kick,Saved,0,0,0.1946,0.1753
+2004-02-21,Chelsea,Arsenal,Arsenal,Vieira,80,111.5000,42.7000,Head,Open Play,From Corner,Corner,Blocked,0,0,0.0717,0.0729
+2004-02-28,Arsenal,Charlton Athletic,Arsenal,Pires,1,115.3000,37.5000,Right Foot,Open Play,From Throw In,Through Ball,Goal,1,0,0.5636,0.5892
+2004-02-28,Arsenal,Charlton Athletic,Arsenal,Henry,3,113.4000,38.6000,Left Foot,Open Play,Regular Play,Cross,Goal,1,0,0.4125,0.2300
+2004-02-28,Arsenal,Charlton Athletic,Arsenal,Cole,6,109.3000,18.2000,Left Foot,Open Play,From Throw In,Pass,Wayward,0,0,0.0255,0.0085
+2004-02-28,Arsenal,Charlton Athletic,Arsenal,Cole,6,106.8000,32.3000,Left Foot,Open Play,From Throw In,Pass,Blocked,0,0,0.0819,0.0682
+2004-02-28,Arsenal,Charlton Athletic,Arsenal,Bergkamp,10,103.7000,50.2000,Right Foot,Open Play,Regular Play,Pass,Off T,0,0,0.0738,0.0842
+2004-02-28,Arsenal,Charlton Athletic,Arsenal,Edu,14,86.7000,25.0000,Left Foot,Open Play,Regular Play,Pass,Off T,0,0,0.0080,0.0068
+2004-02-28,Arsenal,Charlton Athletic,Arsenal,Bergkamp,15,100.8000,26.4000,Right Foot,Open Play,Regular Play,None,Blocked,0,0,0.0311,0.0384
+2004-02-28,Arsenal,Charlton Athletic,Arsenal,Bergkamp,16,100.2000,40.0000,Right Foot,Open Play,From Corner,None,Blocked,0,0,0.0144,0.0240
+2004-02-28,Arsenal,Charlton Athletic,Charlton Athletic,Paolo Di Canio,18,97.5000,33.9000,Right Foot,Open Play,Regular Play,Pass,Off T,0,0,0.0305,0.0457
+2004-02-28,Arsenal,Charlton Athletic,Arsenal,Edu,19,93.4000,39.0000,Left Foot,Open Play,Regular Play,Pass,Off T,0,0,0.0283,0.0396
+2004-02-28,Arsenal,Charlton Athletic,Arsenal,Ljungberg,22,107.3000,51.4000,Left Foot,Open Play,Regular Play,Pass,Saved,0,0,0.1107,0.0729
+2004-02-28,Arsenal,Charlton Athletic,Arsenal,Vieira,24,95.0000,45.3000,Right Foot,Open Play,Regular Play,Pass,Saved,0,0,0.0520,0.0674
+2004-02-28,Arsenal,Charlton Athletic,Arsenal,Pires,30,100.3000,28.2000,Right Foot,Open Play,Regular Play,Pass,Off T,0,0,0.0403,0.0371
+2004-02-28,Arsenal,Charlton Athletic,Charlton Athletic,Claus Jensen,31,88.8000,61.0000,Right Foot,Open Play,Regular Play,Pass,Off T,0,0,0.0102,0.0057
+2004-02-28,Arsenal,Charlton Athletic,Arsenal,Henry,34,107.8000,42.3000,Right Foot,Open Play,From Free Kick,Pass,Saved,0,0,0.0815,0.0858
+2004-02-28,Arsenal,Charlton Athletic,Arsenal,Bergkamp,38,93.9000,41.2000,Right Foot,Open Play,From Corner,None,Off T,0,0,0.0274,0.0274
+2004-02-28,Arsenal,Charlton Athletic,Charlton Athletic,Matt Holland,39,84.6000,34.7000,Right Foot,Open Play,From Throw In,Pass,Blocked,0,0,0.0042,0.0071
+2004-02-28,Arsenal,Charlton Athletic,Charlton Athletic,Graham Stuart,40,104.1000,28.9000,Right Foot,Open Play,From Corner,Pass,Off T,0,0,0.0383,0.0342
+2004-02-28,Arsenal,Charlton Athletic,Arsenal,Henry,41,92.6000,28.7000,Right Foot,Open Play,From Goal Kick,Pass,Saved,0,0,0.0108,0.0258
+2004-02-28,Arsenal,Charlton Athletic,Arsenal,Edu,45,88.2000,40.8000,Left Foot,Free Kick,From Free Kick,None,Off T,0,0,0.0578,0.0298
+2004-02-28,Arsenal,Charlton Athletic,Charlton Athletic,Hermann Hreidarsson,50,105.2000,39.8000,Left Foot,Open Play,From Free Kick,Cross,Off T,0,0,0.1951,0.0592
+2004-02-28,Arsenal,Charlton Athletic,Charlton Athletic,Graham Stuart,54,101.9000,34.9000,Right Foot,Open Play,From Corner,None,Blocked,0,0,0.0292,0.0491
+2004-02-28,Arsenal,Charlton Athletic,Charlton Athletic,Paolo Di Canio,54,108.0000,55.3000,Left Foot,Open Play,From Corner,None,Blocked,0,0,0.0225,0.0297
+2004-02-28,Arsenal,Charlton Athletic,Charlton Athletic,Claus Jensen,58,93.1000,31.9000,Right Foot,Free Kick,From Free Kick,None,Goal,1,0,0.0518,0.0548
+2004-02-28,Arsenal,Charlton Athletic,Arsenal,Henry,60,109.2000,52.6000,Right Foot,Open Play,From Counter,Pass,Saved,0,0,0.2473,0.1368
+2004-02-28,Arsenal,Charlton Athletic,Arsenal,Vieira,61,117.7000,41.6000,Head,Open Play,From Free Kick,Free Kick,Off T,0,0,0.3200,0.3455
+2004-02-28,Arsenal,Charlton Athletic,Arsenal,Henry,65,87.7000,46.7000,Right Foot,Free Kick,From Free Kick,None,Saved Off Target,0,0,0.0636,0.0273
+2004-02-28,Arsenal,Charlton Athletic,Charlton Athletic,Radostin Kishishev,72,95.0000,22.7000,Right Foot,Open Play,From Corner,Pass,Blocked,0,0,0.0572,0.0140
+2004-02-28,Arsenal,Charlton Athletic,Charlton Athletic,Graham Stuart,75,116.7000,36.2000,Head,Open Play,From Goal Kick,Cross,Wayward,0,0,0.4192,0.2301
+2004-02-28,Arsenal,Charlton Athletic,Arsenal,Reyes,81,91.6000,49.9000,Left Foot,Open Play,From Throw In,Pass,Off T,0,0,0.0235,0.0475
+2004-02-28,Arsenal,Charlton Athletic,Charlton Athletic,Claus Jensen,84,102.2000,33.8000,Right Foot,Open Play,From Throw In,None,Off T,0,0,0.0237,0.0474
+2004-02-28,Arsenal,Charlton Athletic,Charlton Athletic,Jonatan Lillebror Johansson,91,101.3000,37.4000,Right Foot,Open Play,From Free Kick,Pass,Post,0,0,0.0353,0.0248
+2004-02-28,Arsenal,Charlton Athletic,Arsenal,Gilberto Silva,92,112.9000,51.6000,Head,Open Play,Regular Play,Pass,Off T,0,0,0.0307,0.0360
+2004-03-13,Blackburn Rovers,Arsenal,Blackburn Rovers,Matt Jansen,1,95.5000,48.4000,Left Foot,Open Play,Regular Play,Pass,Blocked,0,0,0.0350,0.0268
+2004-03-13,Blackburn Rovers,Arsenal,Blackburn Rovers,Craig Short,5,111.6000,42.1000,Head,Open Play,From Corner,Corner,Blocked,0,0,0.0335,0.0635
+2004-03-13,Blackburn Rovers,Arsenal,Blackburn Rovers,Lucas Neill,5,96.1000,44.3000,Right Foot,Open Play,From Corner,None,Off T,0,0,0.0386,0.0373
+2004-03-13,Blackburn Rovers,Arsenal,Arsenal,Henry,16,78.1000,48.3000,Right Foot,Free Kick,From Free Kick,None,Saved,0,0,0.0241,0.0074
+2004-03-13,Blackburn Rovers,Arsenal,Arsenal,Henry,19,105.9000,27.9000,Left Foot,Open Play,From Free Kick,Pass,Saved,0,0,0.0776,0.1026
+2004-03-13,Blackburn Rovers,Arsenal,Arsenal,Henry,20,91.3000,29.2000,Right Foot,Free Kick,From Free Kick,None,Off T,0,0,0.0359,0.0321
+2004-03-13,Blackburn Rovers,Arsenal,Arsenal,Henry,28,86.1000,32.1000,Right Foot,Open Play,From Corner,None,Off T,0,0,0.0055,0.0132
+2004-03-13,Blackburn Rovers,Arsenal,Arsenal,Pires,29,96.0000,31.1000,Right Foot,Open Play,From Free Kick,Pass,Off T,0,0,0.0415,0.0393
+2004-03-13,Blackburn Rovers,Arsenal,Arsenal,Reyes,30,103.9000,20.0000,Left Foot,Open Play,From Goal Kick,None,Off T,0,0,0.0207,0.0088
+2004-03-13,Blackburn Rovers,Arsenal,Blackburn Rovers,Jonathan Douglas,31,98.5000,31.0000,Left Foot,Open Play,From Free Kick,None,Blocked,0,0,0.0330,0.0262
+2004-03-13,Blackburn Rovers,Arsenal,Blackburn Rovers,Matt Jansen,36,112.9000,29.9000,Head,Open Play,From Throw In,Cross,Off T,0,0,0.0654,0.0686
+2004-03-13,Blackburn Rovers,Arsenal,Arsenal,Henry,39,111.3000,40.0000,Head,Open Play,From Throw In,Cross,Off T,0,0,0.1069,0.1158
+2004-03-13,Blackburn Rovers,Arsenal,Blackburn Rovers,Andy Cole,40,113.6000,58.0000,Right Foot,Open Play,From Throw In,Pass,Saved,0,0,0.0177,0.0090
+2004-03-13,Blackburn Rovers,Arsenal,Arsenal,Henry,43,95.5000,33.2000,Left Foot,Open Play,From Free Kick,Pass,Off T,0,0,0.0227,0.0392
+2004-03-13,Blackburn Rovers,Arsenal,Arsenal,Pires,44,101.9000,51.6000,Right Foot,Open Play,From Goal Kick,Pass,Blocked,0,0,0.0455,0.0543
+2004-03-13,Blackburn Rovers,Arsenal,Blackburn Rovers,Tugay Kerimoğlu,45,96.5000,47.3000,Right Foot,Open Play,From Corner,None,Wayward,0,0,0.0150,0.0323
+2004-03-13,Blackburn Rovers,Arsenal,Arsenal,Henry,55,91.8000,32.4000,Right Foot,Free Kick,From Free Kick,None,Goal,1,0,0.0536,0.0488
+2004-03-13,Blackburn Rovers,Arsenal,Arsenal,Pires,64,99.1000,26.1000,Right Foot,Open Play,From Free Kick,Free Kick,Blocked,0,0,0.0334,0.0334
+2004-03-13,Blackburn Rovers,Arsenal,Blackburn Rovers,Andy Cole,68,109.0000,37.3000,Right Foot,Open Play,From Corner,None,Off T,0,0,0.0444,0.0516
+2004-03-13,Blackburn Rovers,Arsenal,Arsenal,Henry,86,108.6000,52.8000,Right Foot,Open Play,Regular Play,Pass,Saved,0,0,0.0831,0.1072
+2004-03-13,Blackburn Rovers,Arsenal,Arsenal,Pires,86,112.3000,37.4000,Right Foot,Open Play,Regular Play,None,Goal,1,0,0.3563,0.4071
+2004-03-13,Blackburn Rovers,Arsenal,Blackburn Rovers,Martin Andresen,92,95.1000,41.7000,Left Foot,Open Play,Regular Play,Pass,Blocked,0,0,0.0310,0.0366
+2004-03-20,Arsenal,Bolton Wanderers,Bolton Wanderers,Kevin Nolan,4,109.7000,27.1000,Left Foot,Open Play,From Free Kick,None,Wayward,0,0,0.0705,0.0524
+2004-03-20,Arsenal,Bolton Wanderers,Arsenal,Henry,5,92.1000,25.7000,Right Foot,Open Play,From Throw In,Pass,Post,0,0,0.0076,0.0166
+2004-03-20,Arsenal,Bolton Wanderers,Arsenal,Pires,5,94.3000,44.9000,Right Foot,Open Play,From Throw In,Pass,Saved,0,0,0.0234,0.0432
+2004-03-20,Arsenal,Bolton Wanderers,Arsenal,Henry,11,93.2000,26.3000,Right Foot,Open Play,Regular Play,Pass,Saved,0,0,0.0104,0.0269
+2004-03-20,Arsenal,Bolton Wanderers,Arsenal,Pires,15,99.0000,30.0000,Right Foot,Open Play,Regular Play,Pass,Goal,1,0,0.0500,0.0596
+2004-03-20,Arsenal,Bolton Wanderers,Arsenal,Henry,17,102.7000,19.6000,Right Foot,Open Play,Regular Play,Pass,Blocked,0,0,0.0220,0.0090
+2004-03-20,Arsenal,Bolton Wanderers,Arsenal,Henry,20,117.0000,30.4000,Left Foot,Open Play,From Free Kick,Pass,Saved,0,0,0.0782,0.0988
+2004-03-20,Arsenal,Bolton Wanderers,Arsenal,Bergkamp,23,112.8000,43.8000,Right Foot,Open Play,Regular Play,Pass,Goal,1,0,0.3430,0.3563
+2004-03-20,Arsenal,Bolton Wanderers,Bolton Wanderers,"Augustine Azuka ""Jay-Jay"" Okocha",25,92.3000,54.5000,Right Foot,Free Kick,From Free Kick,None,Blocked,0,0,0.0609,0.0275
+2004-03-20,Arsenal,Bolton Wanderers,Arsenal,Gilberto Silva,33,98.2000,46.1000,Right Foot,Open Play,From Throw In,Pass,Saved,0,0,0.0352,0.0438
+2004-03-20,Arsenal,Bolton Wanderers,Bolton Wanderers,"Bruno N""Gotty",39,111.4000,44.0000,Right Foot,Open Play,From Corner,None,Blocked,0,0,0.1604,0.0946
+2004-03-20,Arsenal,Bolton Wanderers,Bolton Wanderers,Iván Campo Ramos,39,117.8000,34.9000,Left Foot,Open Play,From Corner,None,Goal,1,0,0.2077,0.2546
+2004-03-20,Arsenal,Bolton Wanderers,Bolton Wanderers,"Augustine Azuka ""Jay-Jay"" Okocha",44,91.4000,31.7000,Left Foot,Open Play,From Throw In,None,Blocked,0,0,0.0117,0.0204
+2004-03-20,Arsenal,Bolton Wanderers,Bolton Wanderers,Stylianos Giannakopoulos,44,111.9000,43.1000,Head,Open Play,Regular Play,Pass,Post,0,0,0.1209,0.1330
+2004-03-20,Arsenal,Bolton Wanderers,Bolton Wanderers,Kevin Nolan,47,108.6000,53.4000,Left Foot,Open Play,Regular Play,Pass,Saved,0,0,0.0401,0.0667
+2004-03-20,Arsenal,Bolton Wanderers,Bolton Wanderers,Kevin Cyril Davies,50,115.2000,34.3000,Head,Open Play,Regular Play,Cross,Off T,0,0,0.0952,0.1455
+2004-03-20,Arsenal,Bolton Wanderers,Bolton Wanderers,Kevin Cyril Davies,51,108.3000,30.4000,Left Foot,Open Play,From Keeper,Cut Back,Blocked,0,0,0.0478,0.0741
+2004-03-20,Arsenal,Bolton Wanderers,Arsenal,Henry,59,97.5000,28.9000,Right Foot,Open Play,From Free Kick,None,Saved,0,0,0.0205,0.0433
+2004-03-20,Arsenal,Bolton Wanderers,Arsenal,Pires,64,108.0000,30.2000,Left Foot,Open Play,Regular Play,Pass,Off T,0,0,0.0817,0.0838
+2004-03-20,Arsenal,Bolton Wanderers,Arsenal,Bergkamp,66,105.4000,53.5000,Right Foot,Open Play,From Free Kick,Pass,Off T,0,0,0.0357,0.0279
+2004-03-20,Arsenal,Bolton Wanderers,Bolton Wanderers,Simon Charlton,90,83.5000,37.0000,Left Foot,Open Play,From Throw In,None,Blocked,0,0,0.0033,0.0055
+2004-03-20,Arsenal,Bolton Wanderers,Bolton Wanderers,Kevin Cyril Davies,91,110.2000,39.2000,Head,Open Play,From Throw In,Cross,Blocked,0,0,0.1144,0.0849
+2004-03-20,Arsenal,Bolton Wanderers,Bolton Wanderers,Iván Campo Ramos,91,111.5000,38.8000,Right Foot,Open Play,From Throw In,None,Off T,0,0,0.4203,0.1631
+2004-03-28,Arsenal,Manchester United,Manchester United,Paul Scholes,0,104.8000,34.7000,Left Foot,Open Play,From Free Kick,Pass,Off T,0,0,0.1418,0.0985
+2004-03-28,Arsenal,Manchester United,Arsenal,Henry,5,103.1000,12.0000,Right Foot,Free Kick,From Free Kick,None,Off T,0,0,0.0353,0.0066
+2004-03-28,Arsenal,Manchester United,Manchester United,Roy Keane,7,95.3000,20.5000,Right Foot,Open Play,Regular Play,Pass,Blocked,0,0,0.0221,0.0095
+2004-03-28,Arsenal,Manchester United,Manchester United,Roy Keane,7,95.2000,26.8000,Right Foot,Open Play,Regular Play,None,Blocked,0,0,0.0125,0.0209
+2004-03-28,Arsenal,Manchester United,Arsenal,Ljungberg,8,103.1000,42.7000,Right Foot,Open Play,From Free Kick,Pass,Blocked,0,0,0.1992,0.2140
+2004-03-28,Arsenal,Manchester United,Arsenal,Ljungberg,8,114.1000,52.5000,Right Foot,Open Play,Regular Play,Pass,Saved,0,0,0.1243,0.1046
+2004-03-28,Arsenal,Manchester United,Manchester United,Eric Daniel Djemba-Djemba,12,95.9000,40.2000,Left Foot,Open Play,From Corner,Corner,Saved,0,0,0.0278,0.0340
+2004-03-28,Arsenal,Manchester United,Arsenal,Reyes,14,107.4000,29.9000,Left Foot,Open Play,Regular Play,Pass,Saved,0,0,0.2422,0.2281
+2004-03-28,Arsenal,Manchester United,Arsenal,Henry,23,100.2000,27.2000,Right Foot,Open Play,Regular Play,None,Blocked,0,0,0.0200,0.0335
+2004-03-28,Arsenal,Manchester United,Arsenal,Campbell,23,112.1000,39.7000,Head,Open Play,From Corner,Corner,Off T,0,0,0.0494,0.0737
+2004-03-28,Arsenal,Manchester United,Arsenal,Henry,26,98.0000,26.9000,Right Foot,Free Kick,From Free Kick,None,Saved,0,0,0.0763,0.0498
+2004-03-28,Arsenal,Manchester United,Arsenal,Henry,27,102.6000,35.8000,Head,Open Play,Regular Play,Cross,Saved,0,0,0.0309,0.0336
+2004-03-28,Arsenal,Manchester United,Arsenal,Edu,29,87.3000,55.0000,Left Foot,Free Kick,From Free Kick,None,Off T,0,0,0.0648,0.0062
+2004-03-28,Arsenal,Manchester United,Arsenal,Pires,36,96.1000,21.9000,Right Foot,Open Play,From Free Kick,Pass,Blocked,0,0,0.0129,0.0103
+2004-03-28,Arsenal,Manchester United,Arsenal,Pires,39,95.5000,35.2000,Right Foot,Open Play,From Goal Kick,None,Blocked,0,0,0.0187,0.0320
+2004-03-28,Arsenal,Manchester United,Manchester United,Paul Scholes,39,94.1000,46.1000,Right Foot,Open Play,Regular Play,Pass,Blocked,0,0,0.0343,0.0285
+2004-03-28,Arsenal,Manchester United,Manchester United,Paul Scholes,45,96.3000,21.3000,Right Foot,Open Play,From Free Kick,Pass,Wayward,0,0,0.0132,0.0096
+2004-03-28,Arsenal,Manchester United,Manchester United,Roy Keane,45,107.6000,49.0000,Left Foot,Open Play,From Free Kick,None,Off T,0,0,0.1306,0.1387
+2004-03-28,Arsenal,Manchester United,Arsenal,Henry,49,88.4000,47.4000,Right Foot,Open Play,Regular Play,Pass,Goal,1,0,0.0144,0.0247
+2004-03-28,Arsenal,Manchester United,Arsenal,Edu,55,112.6000,39.7000,Head,Open Play,From Corner,Corner,Off T,0,0,0.0484,0.0890
+2004-03-28,Arsenal,Manchester United,Manchester United,Roy Keane,58,111.4000,49.5000,Right Foot,Open Play,From Throw In,Cross,Saved,0,0,0.1023,0.1291
+2004-03-28,Arsenal,Manchester United,Manchester United,Louis Saha,67,94.7000,55.5000,Left Foot,Open Play,From Throw In,Pass,Wayward,0,0,0.0076,0.0130
+2004-03-28,Arsenal,Manchester United,Arsenal,Henry,70,89.9000,29.2000,Right Foot,Open Play,From Corner,Pass,Blocked,0,0,0.0117,0.0201
+2004-03-28,Arsenal,Manchester United,Arsenal,Ljungberg,79,100.5000,45.1000,Left Foot,Open Play,Regular Play,Pass,Saved,0,0,0.1403,0.1678
+2004-03-28,Arsenal,Manchester United,Manchester United,Wes Brown,82,115.5000,44.4000,Head,Open Play,From Corner,Pass,Off T,0,0,0.2905,0.2105
+2004-03-28,Arsenal,Manchester United,Manchester United,Louis Saha,85,114.8000,33.5000,Left Foot,Open Play,From Throw In,Cross,Goal,1,0,0.4523,0.3056
+2004-03-28,Arsenal,Manchester United,Arsenal,Henry,87,104.9000,29.1000,Left Foot,Open Play,Regular Play,Pass,Saved,0,0,0.0931,0.0843
+2004-03-28,Arsenal,Manchester United,Arsenal,Gilberto Silva,87,115.6000,47.0000,Head,Open Play,From Corner,Corner,Wayward,0,0,0.1078,0.0793
+2004-03-28,Arsenal,Manchester United,Manchester United,Ruud van Nistelrooy,89,111.2000,42.0000,Head,Open Play,Regular Play,Pass,Saved,0,0,0.1405,0.1220
+2004-03-28,Arsenal,Manchester United,Arsenal,Bergkamp,89,101.3000,19.3000,Right Foot,Open Play,Regular Play,Pass,Blocked,0,0,0.0278,0.0101
+2004-03-28,Arsenal,Manchester United,Arsenal,Lauren,89,110.7000,52.0000,Right Foot,Open Play,Regular Play,Through Ball,Saved,0,0,0.2231,0.1071
+2004-03-28,Arsenal,Manchester United,Arsenal,Henry,90,111.7000,45.9000,Head,Open Play,Regular Play,None,Off T,0,0,0.3587,0.1615
+2004-04-09,Arsenal,Liverpool,Liverpool,John Arne Semundseth Riise,0,81.9000,29.0000,Left Foot,Open Play,From Corner,None,Off T,0,0,0.0043,0.0051
+2004-04-09,Arsenal,Liverpool,Liverpool,Sami Hyypiä,4,117.9000,40.8000,Head,Open Play,From Corner,Pass,Goal,1,0,0.4478,0.7911
+2004-04-09,Arsenal,Liverpool,Liverpool,Harry Kewell,20,97.6000,33.5000,Left Foot,Open Play,From Goal Kick,None,Blocked,0,0,0.0275,0.0367
+2004-04-09,Arsenal,Liverpool,Liverpool,Sami Hyypiä,20,112.2000,39.6000,Head,Open Play,From Corner,Corner,Off T,0,0,0.0418,0.0855
+2004-04-09,Arsenal,Liverpool,Arsenal,Ljungberg,25,110.4000,52.4000,Right Foot,Open Play,Regular Play,Pass,Saved,0,0,0.1151,0.1166
+2004-04-09,Arsenal,Liverpool,Arsenal,Henry,26,103.1000,28.1000,Right Foot,Open Play,From Corner,Corner,Off T,0,0,0.0222,0.0309
+2004-04-09,Arsenal,Liverpool,Liverpool,Michael Owen,29,107.6000,35.9000,Right Foot,Open Play,From Free Kick,Pass,Off T,0,0,0.6048,0.3849
+2004-04-09,Arsenal,Liverpool,Arsenal,Henry,30,104.3000,30.3000,Left Foot,Open Play,Regular Play,Pass,Goal,1,0,0.2239,0.3139
+2004-04-09,Arsenal,Liverpool,Arsenal,Henry,32,91.3000,26.1000,Right Foot,Open Play,From Throw In,Pass,Blocked,0,0,0.0196,0.0178
+2004-04-09,Arsenal,Liverpool,Liverpool,Michael Owen,41,112.2000,48.2000,Right Foot,Open Play,From Keeper,Through Ball,Goal,1,0,0.3964,0.3145
+2004-04-09,Arsenal,Liverpool,Liverpool,Harry Kewell,42,114.8000,26.5000,Left Foot,Open Play,Regular Play,Cross,Saved,0,0,0.0191,0.0186
+2004-04-09,Arsenal,Liverpool,Arsenal,Lauren,45,110.1000,45.7000,Right Foot,Open Play,From Kick Off,None,Blocked,0,0,0.0582,0.0813
+2004-04-09,Arsenal,Liverpool,Arsenal,Henry,45,118.3000,47.4000,Left Foot,Open Play,From Kick Off,None,Off T,0,0,0.1092,0.1294
+2004-04-09,Arsenal,Liverpool,Liverpool,Harry Kewell,47,93.1000,43.8000,Right Foot,Open Play,Regular Play,Pass,Off T,0,0,0.0348,0.0440
+2004-04-09,Arsenal,Liverpool,Arsenal,Pires,48,112.7000,31.6000,Left Foot,Open Play,From Goal Kick,Pass,Goal,1,0,0.0827,0.2403
+2004-04-09,Arsenal,Liverpool,Arsenal,Henry,49,112.1000,30.0000,Right Foot,Open Play,Regular Play,Pass,Goal,1,0,0.2214,0.3013
+2004-04-09,Arsenal,Liverpool,Arsenal,Henry,55,89.5000,28.7000,Right Foot,Open Play,From Goal Kick,Pass,Off T,0,0,0.0144,0.0199
+2004-04-09,Arsenal,Liverpool,Liverpool,Harry Kewell,58,96.8000,26.4000,Right Foot,Open Play,From Throw In,None,Off T,0,0,0.0137,0.0191
+2004-04-09,Arsenal,Liverpool,Arsenal,Henry,68,111.4000,39.2000,Head,Open Play,Regular Play,Cross,Off T,0,0,0.2229,0.1119
+2004-04-09,Arsenal,Liverpool,Liverpool,Steven Gerrard,75,96.1000,53.2000,Right Foot,Free Kick,From Free Kick,None,Blocked,0,0,0.0617,0.0429
+2004-04-09,Arsenal,Liverpool,Arsenal,Henry,76,111.6000,41.2000,Right Foot,Open Play,Regular Play,Pass,Saved,0,0,0.2862,0.2719
+2004-04-09,Arsenal,Liverpool,Arsenal,Henry,76,112.9000,42.7000,Other,Open Play,Regular Play,None,Goal,1,0,0.3942,0.2438
+2004-04-09,Arsenal,Liverpool,Liverpool,Steven Gerrard,79,91.1000,36.1000,Right Foot,Open Play,From Free Kick,Free Kick,Blocked,0,0,0.0150,0.0267
+2004-04-09,Arsenal,Liverpool,Liverpool,Michael Owen,79,106.9000,31.4000,Right Foot,Open Play,From Free Kick,None,Saved,0,0,0.2273,0.1571
+2004-04-09,Arsenal,Liverpool,Arsenal,Bergkamp,82,91.5000,34.5000,Right Foot,Open Play,From Free Kick,Pass,Blocked,0,0,0.0183,0.0302
+2004-04-09,Arsenal,Liverpool,Arsenal,Ljungberg,83,117.9000,24.7000,Right Foot,Open Play,From Free Kick,Pass,Off T,0,0,0.0208,0.0116
+2004-04-09,Arsenal,Liverpool,Liverpool,Steven Gerrard,84,92.1000,30.4000,Right Foot,Open Play,From Throw In,None,Off T,0,0,0.0079,0.0146
+2004-04-09,Arsenal,Liverpool,Arsenal,Bergkamp,89,107.7000,28.8000,Right Foot,Open Play,Regular Play,Pass,Blocked,0,0,0.0469,0.0852
+2004-04-11,Newcastle United,Arsenal,Newcastle United,Craig Bellamy,3,105.3000,54.4000,Right Foot,Open Play,From Throw In,Through Ball,Saved,0,0,0.1100,0.0773
+2004-04-11,Newcastle United,Arsenal,Newcastle United,Craig Bellamy,5,110.1000,43.4000,Right Foot,Open Play,Regular Play,Cross,Saved,0,0,0.2105,0.1918
+2004-04-11,Newcastle United,Arsenal,Newcastle United,Alan Shearer,8,106.1000,72.9000,Right Foot,Open Play,Regular Play,Pass,Off T,0,0,0.0165,0.0055
+2004-04-11,Newcastle United,Arsenal,Arsenal,Henry,17,100.2000,43.5000,Right Foot,Open Play,Regular Play,Pass,Off T,0,0,0.0859,0.0919
+2004-04-11,Newcastle United,Arsenal,Newcastle United,Gary Speed,30,89.4000,42.1000,Left Foot,Open Play,From Throw In,Pass,Off T,0,0,0.0160,0.0233
+2004-04-11,Newcastle United,Arsenal,Arsenal,Henry,33,95.0000,19.1000,Right Foot,Open Play,From Free Kick,Pass,Off T,0,0,0.0193,0.0077
+2004-04-11,Newcastle United,Arsenal,Arsenal,Gilberto Silva,34,92.9000,37.1000,Right Foot,Open Play,From Free Kick,Pass,Blocked,0,0,0.0323,0.0276
+2004-04-11,Newcastle United,Arsenal,Arsenal,Henry,37,103.8000,25.3000,Left Foot,Open Play,From Throw In,Pass,Off T,0,0,0.0384,0.0613
+2004-04-11,Newcastle United,Arsenal,Newcastle United,Darren Ambrose,41,98.6000,41.7000,Right Foot,Open Play,From Free Kick,None,Saved,0,0,0.0704,0.0552
+2004-04-11,Newcastle United,Arsenal,Arsenal,Wiltord,44,105.8000,33.9000,Left Foot,Open Play,Regular Play,None,Off T,0,0,0.3261,0.4158
+2004-04-11,Newcastle United,Arsenal,Newcastle United,Laurent Robert,47,87.1000,32.1000,Left Foot,Free Kick,From Free Kick,None,Blocked,0,0,0.0240,0.0227
+2004-04-11,Newcastle United,Arsenal,Newcastle United,Laurent Robert,53,89.9000,28.5000,Left Foot,Free Kick,From Free Kick,None,Saved,0,0,0.0283,0.0230
+2004-04-11,Newcastle United,Arsenal,Arsenal,Henry,62,116.9000,49.8000,Right Foot,Open Play,From Keeper,Through Ball,Post,0,0,0.4670,0.4652
+2004-04-11,Newcastle United,Arsenal,Arsenal,Henry,65,89.3000,32.6000,Right Foot,Open Play,From Corner,None,Blocked,0,0,0.0113,0.0204
+2004-04-11,Newcastle United,Arsenal,Newcastle United,Olivier Bernard,67,112.9000,20.6000,Left Foot,Open Play,From Free Kick,Pass,Off T,0,0,0.0385,0.0100
+2004-04-11,Newcastle United,Arsenal,Arsenal,Reyes,73,93.1000,55.2000,Left Foot,Open Play,From Throw In,None,Blocked,0,0,0.0110,0.0152
+2004-04-11,Newcastle United,Arsenal,Newcastle United,Laurent Robert,75,78.2000,38.9000,Left Foot,Open Play,Regular Play,Pass,Blocked,0,0,0.0064,0.0052
+2004-04-11,Newcastle United,Arsenal,Arsenal,Reyes,75,113.8000,33.3000,Head,Open Play,Regular Play,Cross,Saved,0,0,0.2133,0.1368
+2004-04-11,Newcastle United,Arsenal,Arsenal,Henry,77,96.6000,24.7000,Right Foot,Open Play,Regular Play,Pass,Off T,0,0,0.0197,0.0230
+2004-04-11,Newcastle United,Arsenal,Newcastle United,Craig Bellamy,81,109.7000,25.1000,Left Foot,Open Play,Regular Play,Pass,Off T,0,0,0.0231,0.0386
+2004-04-11,Newcastle United,Arsenal,Arsenal,Touré,92,111.5000,43.0000,Head,Open Play,From Corner,Corner,Off T,0,0,0.1192,0.1005
+2004-04-16,Arsenal,Leeds United,Arsenal,Wiltord,3,112.6000,36.2000,Left Foot,Open Play,Regular Play,Cut Back,Wayward,0,0,0.2885,0.2477
+2004-04-16,Arsenal,Leeds United,Arsenal,Pires,5,100.9000,29.9000,Right Foot,Open Play,From Free Kick,Through Ball,Goal,1,0,0.2322,0.1096
+2004-04-16,Arsenal,Leeds United,Arsenal,Henry,11,97.6000,46.0000,Left Foot,Open Play,From Throw In,Pass,Off T,0,0,0.0327,0.0340
+2004-04-16,Arsenal,Leeds United,Leeds United,Alan Smith,11,98.6000,30.5000,Left Foot,Open Play,From Goal Kick,Pass,Off T,0,0,0.0185,0.0391
+2004-04-16,Arsenal,Leeds United,Leeds United,Mark Viduka,20,92.4000,47.1000,Left Foot,Open Play,Regular Play,Pass,Saved,0,0,0.0204,0.0318
+2004-04-16,Arsenal,Leeds United,Arsenal,Henry,26,109.0000,45.5000,Left Foot,Open Play,From Throw In,Through Ball,Goal,1,0,0.4897,0.5212
+2004-04-16,Arsenal,Leeds United,Leeds United,Ian Harte,28,81.8000,39.3000,Right Foot,Open Play,From Throw In,None,Off T,0,0,0.0125,0.0066
+2004-04-16,Arsenal,Leeds United,Arsenal,Henry,32,107.8000,40.0000,Right Foot,Penalty,Other,None,Goal,1,1,0.7405,0.7835
+2004-04-16,Arsenal,Leeds United,Leeds United,Ian Harte,34,87.2000,40.3000,Left Foot,Free Kick,From Free Kick,None,Off T,0,0,0.0602,0.0205
+2004-04-16,Arsenal,Leeds United,Arsenal,Vieira,37,112.0000,36.0000,Head,Open Play,From Corner,Cross,Off T,0,0,0.1115,0.0671
+2004-04-16,Arsenal,Leeds United,Arsenal,Henry,45,85.2000,39.8000,Right Foot,Open Play,From Corner,Corner,Off T,0,0,0.0239,0.0140
+2004-04-16,Arsenal,Leeds United,Arsenal,Henry,49,102.5000,30.4000,Right Foot,Open Play,From Counter,Through Ball,Goal,1,0,0.2700,0.2102
+2004-04-16,Arsenal,Leeds United,Arsenal,Wiltord,51,104.8000,36.9000,Right Foot,Open Play,From Goal Kick,Through Ball,Off T,0,0,0.3520,0.1872
+2004-04-16,Arsenal,Leeds United,Arsenal,Bergkamp,55,110.4000,58.2000,Right Foot,Open Play,Regular Play,Pass,Blocked,0,0,0.0132,0.0106
+2004-04-16,Arsenal,Leeds United,Arsenal,Henry,66,111.3000,33.9000,Right Foot,Open Play,Regular Play,Pass,Goal,1,0,0.3575,0.4511
+2004-04-16,Arsenal,Leeds United,Arsenal,Henry,74,98.0000,14.6000,Right Foot,Free Kick,From Free Kick,None,Off T,0,0,0.1091,0.0072
+2004-04-16,Arsenal,Leeds United,Arsenal,Reyes,79,100.1000,32.2000,Right Foot,Open Play,From Counter,Pass,Blocked,0,0,0.0595,0.0625
+2004-04-16,Arsenal,Leeds United,Arsenal,Campbell,80,113.9000,36.5000,Head,Open Play,From Corner,Corner,Off T,0,0,0.0633,0.1484
+2004-04-16,Arsenal,Leeds United,Arsenal,Henry,81,107.6000,32.5000,Left Foot,Open Play,From Counter,Through Ball,Off T,0,0,0.2762,0.2327
+2004-04-16,Arsenal,Leeds United,Arsenal,Reyes,87,95.2000,35.6000,Left Foot,Open Play,Regular Play,Pass,Saved,0,0,0.0388,0.0451
+2004-04-16,Arsenal,Leeds United,Leeds United,Jermaine Pennant,88,92.7000,34.2000,Right Foot,Free Kick,From Free Kick,None,Off T,0,0,0.0592,0.0517
+2004-04-16,Arsenal,Leeds United,Arsenal,Reyes,91,106.7000,46.4000,Left Foot,Open Play,From Throw In,Through Ball,Saved,0,0,0.5535,0.4539
+2004-04-25,Tottenham Hotspur,Arsenal,Arsenal,Vieira,2,111.3000,39.7000,Right Foot,Open Play,From Counter,Pass,Goal,1,0,0.8678,0.8307
+2004-04-25,Tottenham Hotspur,Arsenal,Arsenal,Bergkamp,16,103.9000,25.9000,Right Foot,Open Play,From Throw In,None,Saved,0,0,0.0582,0.0324
+2004-04-25,Tottenham Hotspur,Arsenal,Tottenham Hotspur,Jamie Redknapp,21,94.1000,29.5000,Right Foot,Open Play,From Free Kick,Free Kick,Saved,0,0,0.0316,0.0244
+2004-04-25,Tottenham Hotspur,Arsenal,Tottenham Hotspur,Mauricio Taricco,26,93.7000,23.1000,Right Foot,Open Play,From Throw In,Pass,Off T,0,0,0.0150,0.0099
+2004-04-25,Tottenham Hotspur,Arsenal,Tottenham Hotspur,Frédéric Oumar Kanouté,30,99.1000,45.7000,Right Foot,Open Play,From Throw In,Pass,Off T,0,0,0.0200,0.0313
+2004-04-25,Tottenham Hotspur,Arsenal,Arsenal,Pires,34,109.7000,32.9000,Left Foot,Open Play,Regular Play,Cross,Goal,1,0,0.1616,0.2483
+2004-04-25,Tottenham Hotspur,Arsenal,Tottenham Hotspur,Frédéric Oumar Kanouté,36,93.3000,33.1000,Right Foot,Open Play,Regular Play,Pass,Saved,0,0,0.0244,0.0326
+2004-04-25,Tottenham Hotspur,Arsenal,Tottenham Hotspur,Simon Davies,37,96.5000,37.8000,Right Foot,Open Play,Regular Play,Pass,Off T,0,0,0.0200,0.0448
+2004-04-25,Tottenham Hotspur,Arsenal,Arsenal,Henry,43,98.4000,44.7000,Left Foot,Open Play,Regular Play,Pass,Saved,0,0,0.1217,0.1055
+2004-04-25,Tottenham Hotspur,Arsenal,Tottenham Hotspur,Johnnie Jackson,44,91.0000,46.7000,Left Foot,Free Kick,From Free Kick,None,Off T,0,0,0.0494,0.0360
+2004-04-25,Tottenham Hotspur,Arsenal,Tottenham Hotspur,Frédéric Oumar Kanouté,53,91.7000,42.8000,Right Foot,Open Play,From Free Kick,Free Kick,Off T,0,0,0.0130,0.0284
+2004-04-25,Tottenham Hotspur,Arsenal,Arsenal,Henry,59,95.7000,23.6000,Right Foot,Open Play,From Free Kick,None,Saved,0,0,0.0133,0.0186
+2004-04-25,Tottenham Hotspur,Arsenal,Tottenham Hotspur,Jamie Redknapp,62,93.0000,38.2000,Right Foot,Open Play,From Throw In,Pass,Goal,1,0,0.0334,0.0329
+2004-04-25,Tottenham Hotspur,Arsenal,Arsenal,Henry,72,108.1000,46.8000,Right Foot,Open Play,From Throw In,Pass,Off T,0,0,0.3552,0.4990
+2004-04-25,Tottenham Hotspur,Arsenal,Tottenham Hotspur,Jamie Redknapp,74,93.6000,26.7000,Right Foot,Free Kick,From Free Kick,None,Saved,0,0,0.0357,0.0388
+2004-04-25,Tottenham Hotspur,Arsenal,Tottenham Hotspur,Frédéric Oumar Kanouté,75,116.6000,24.9000,Right Foot,Open Play,From Throw In,None,Saved,0,0,0.0488,0.0114
+2004-04-25,Tottenham Hotspur,Arsenal,Arsenal,Pires,78,107.4000,49.7000,Right Foot,Open Play,From Free Kick,Pass,Post,0,0,0.2545,0.3121
+2004-04-25,Tottenham Hotspur,Arsenal,Arsenal,Henry,78,93.9000,27.7000,Right Foot,Open Play,From Free Kick,Pass,Blocked,0,0,0.0145,0.0207
+2004-04-25,Tottenham Hotspur,Arsenal,Tottenham Hotspur,Jermain Defoe,82,111.0000,30.5000,Left Foot,Open Play,From Goal Kick,Cross,Blocked,0,0,0.1108,0.1136
+2004-04-25,Tottenham Hotspur,Arsenal,Arsenal,Henry,84,109.8000,31.2000,Right Foot,Open Play,From Free Kick,Cut Back,Blocked,0,0,0.2479,0.1439
+2004-04-25,Tottenham Hotspur,Arsenal,Tottenham Hotspur,Jermain Defoe,85,112.1000,30.8000,Head,Open Play,From Free Kick,Cross,Wayward,0,0,0.0209,0.0342
+2004-04-25,Tottenham Hotspur,Arsenal,Tottenham Hotspur,Jermain Defoe,90,99.2000,25.7000,Right Foot,Free Kick,From Free Kick,None,Saved,0,0,0.0702,0.0474
+2004-04-25,Tottenham Hotspur,Arsenal,Tottenham Hotspur,Robbie Keane,93,108.0000,40.1000,Right Foot,Penalty,Other,None,Goal,1,1,0.7405,0.7835
+2004-05-01,Arsenal,Birmingham City,Arsenal,Bergkamp,5,103.8000,55.9000,Right Foot,Open Play,From Throw In,Pass,Off T,0,0,0.0306,0.0250
+2004-05-01,Arsenal,Birmingham City,Arsenal,Reyes,6,100.2000,30.5000,Left Foot,Open Play,Regular Play,Pass,Off T,0,0,0.0462,0.0403
+2004-05-01,Arsenal,Birmingham City,Birmingham City,Stephen Clemence,13,106.9000,31.9000,Left Foot,Open Play,From Throw In,Cross,Blocked,0,0,0.0358,0.0455
+2004-05-01,Arsenal,Birmingham City,Arsenal,Reyes,16,103.5000,45.5000,Right Foot,Open Play,From Free Kick,Cross,Off T,0,0,0.0657,0.0840
+2004-05-01,Arsenal,Birmingham City,Arsenal,Henry,23,84.6000,29.9000,Right Foot,Free Kick,From Free Kick,None,Off T,0,0,0.0595,0.0076
+2004-05-01,Arsenal,Birmingham City,Birmingham City,Robbie Savage,34,93.3000,49.4000,Right Foot,Free Kick,From Free Kick,None,Blocked,0,0,0.0525,0.0463
+2004-05-01,Arsenal,Birmingham City,Arsenal,Henry,34,90.8000,27.6000,Right Foot,Open Play,Regular Play,Pass,Off T,0,0,0.0142,0.0216
+2004-05-01,Arsenal,Birmingham City,Arsenal,Touré,36,118.3000,30.7000,Head,Open Play,From Free Kick,None,Off T,0,0,0.0640,0.0515
+2004-05-01,Arsenal,Birmingham City,Arsenal,Henry,56,91.2000,43.1000,Right Foot,Free Kick,From Free Kick,None,Off T,0,0,0.0444,0.0426
+2004-05-01,Arsenal,Birmingham City,Birmingham City,Stephen Clemence,65,91.0000,51.4000,Left Foot,Open Play,Regular Play,Pass,Saved,0,0,0.0156,0.0233
+2004-05-01,Arsenal,Birmingham City,Arsenal,Henry,70,106.8000,25.8000,Left Foot,Open Play,Regular Play,Pass,Saved,0,0,0.0510,0.0601
+2004-05-01,Arsenal,Birmingham City,Arsenal,Bergkamp,73,107.8000,45.7000,Right Foot,Open Play,From Free Kick,Cross,Saved,0,0,0.1310,0.0978
+2004-05-01,Arsenal,Birmingham City,Arsenal,Bergkamp,84,90.1000,54.0000,Right Foot,Open Play,From Corner,Pass,Blocked,0,0,0.0068,0.0105
+2004-05-04,Portsmouth,Arsenal,Arsenal,Bentley,7,85.4000,48.3000,Right Foot,Open Play,Regular Play,None,Off T,0,0,0.0117,0.0092
+2004-05-04,Portsmouth,Arsenal,Arsenal,Ljungberg,10,107.7000,28.9000,Left Foot,Open Play,From Throw In,None,Blocked,0,0,0.0785,0.0636
+2004-05-04,Portsmouth,Arsenal,Arsenal,Parlour,11,89.0000,40.1000,Right Foot,Open Play,From Throw In,None,Saved,0,0,0.0187,0.0254
+2004-05-04,Portsmouth,Arsenal,Portsmouth,Yakubu Aiyegbeni,11,99.1000,26.6000,Right Foot,Open Play,From Counter,Pass,Saved,0,0,0.0351,0.0372
+2004-05-04,Portsmouth,Arsenal,Portsmouth,Trésor Lomana LuaLua,13,103.8000,55.1000,Right Foot,Open Play,From Counter,Pass,Off T,0,0,0.0236,0.0515
+2004-05-04,Portsmouth,Arsenal,Arsenal,Reyes,16,92.3000,29.7000,Left Foot,Open Play,From Free Kick,Free Kick,Off T,0,0,0.0099,0.0301
+2004-05-04,Portsmouth,Arsenal,Arsenal,Parlour,21,88.6000,47.5000,Right Foot,Open Play,Regular Play,Pass,Off T,0,0,0.0095,0.0235
+2004-05-04,Portsmouth,Arsenal,Arsenal,Reyes,21,106.2000,27.1000,Left Foot,Open Play,Regular Play,Pass,Off T,0,0,0.0351,0.0682
+2004-05-04,Portsmouth,Arsenal,Arsenal,Henry,23,97.5000,25.4000,Right Foot,Open Play,From Throw In,Pass,Blocked,0,0,0.0247,0.0247
+2004-05-04,Portsmouth,Arsenal,Arsenal,Vieira,24,113.3000,41.8000,Head,Open Play,From Corner,Corner,Off T,0,0,0.1142,0.1696
+2004-05-04,Portsmouth,Arsenal,Arsenal,Reyes,28,93.2000,37.3000,Left Foot,Open Play,From Corner,Pass,Post,0,0,0.0188,0.0220
+2004-05-04,Portsmouth,Arsenal,Portsmouth,Yakubu Aiyegbeni,29,114.7000,29.7000,Right Foot,Open Play,Regular Play,None,Goal,1,0,0.1002,0.2051
+2004-05-04,Portsmouth,Arsenal,Arsenal,Henry,32,98.7000,36.0000,Right Foot,Open Play,Regular Play,Through Ball,Saved,0,0,0.2436,0.2653
+2004-05-04,Portsmouth,Arsenal,Portsmouth,Yakubu Aiyegbeni,40,91.6000,32.7000,Left Foot,Open Play,Regular Play,Pass,Blocked,0,0,0.0147,0.0190
+2004-05-04,Portsmouth,Arsenal,Portsmouth,Yakubu Aiyegbeni,43,113.6000,36.0000,Head,Open Play,From Free Kick,Cross,Off T,0,0,0.0802,0.1426
+2004-05-04,Portsmouth,Arsenal,Portsmouth,Trésor Lomana LuaLua,47,82.2000,45.8000,Right Foot,Open Play,Regular Play,None,Off T,0,0,0.0107,0.0074
+2004-05-04,Portsmouth,Arsenal,Arsenal,Henry,48,103.9000,37.1000,Right Foot,Open Play,From Goal Kick,Pass,Saved to Post,0,0,0.0876,0.0755
+2004-05-04,Portsmouth,Arsenal,Arsenal,Reyes,49,103.5000,39.3000,Left Foot,Open Play,From Corner,None,Goal,1,0,0.0595,0.0443
+2004-05-04,Portsmouth,Arsenal,Arsenal,Reyes,52,103.5000,40.9000,Left Foot,Open Play,From Goal Kick,Pass,Off T,0,0,0.4110,0.4853
+2004-05-04,Portsmouth,Arsenal,Arsenal,Reyes,60,94.0000,48.6000,Left Foot,Open Play,From Throw In,Pass,Off T,0,0,0.0255,0.0318
+2004-05-04,Portsmouth,Arsenal,Arsenal,Kanu,61,98.4000,22.2000,Right Foot,Open Play,From Throw In,Pass,Blocked,0,0,0.0186,0.0124
+2004-05-04,Portsmouth,Arsenal,Arsenal,Kanu,62,104.5000,46.7000,Right Foot,Open Play,From Throw In,Pass,Blocked,0,0,0.1001,0.0879
+2004-05-04,Portsmouth,Arsenal,Arsenal,Kanu,62,102.3000,46.2000,Right Foot,Open Play,From Throw In,None,Off T,0,0,0.0335,0.0472
+2004-05-04,Portsmouth,Arsenal,Arsenal,Henry,68,108.7000,30.7000,Right Foot,Open Play,From Throw In,Cross,Off T,0,0,0.1159,0.0757
+2004-05-04,Portsmouth,Arsenal,Portsmouth,Steve Stone,70,72.6000,78.5000,Right Foot,Open Play,Regular Play,None,Wayward,0,0,0.0549,0.0073
+2004-05-04,Portsmouth,Arsenal,Arsenal,Vieira,76,100.4000,40.3000,Right Foot,Open Play,Regular Play,Pass,Blocked,0,0,0.0974,0.0530
+2004-05-04,Portsmouth,Arsenal,Portsmouth,Yakubu Aiyegbeni,77,102.4000,34.5000,Right Foot,Open Play,From Free Kick,Pass,Saved,0,0,0.3114,0.4083
+2004-05-04,Portsmouth,Arsenal,Portsmouth,Dejan Stefanovic,80,91.1000,42.4000,Left Foot,Free Kick,From Free Kick,None,Saved,0,0,0.0214,0.0438
+2004-05-04,Portsmouth,Arsenal,Portsmouth,Dejan Stefanovic,81,114.4000,33.3000,Head,Open Play,From Corner,Corner,Off T,0,0,0.0993,0.0646
+2004-05-04,Portsmouth,Arsenal,Arsenal,Ljungberg,84,96.4000,44.6000,Right Foot,Open Play,From Goal Kick,Pass,Off T,0,0,0.0356,0.0530
+2004-05-04,Portsmouth,Arsenal,Portsmouth,Trésor Lomana LuaLua,84,106.2000,38.7000,Left Foot,Open Play,From Goal Kick,Cross,Blocked,0,0,0.1333,0.0967
+2004-05-04,Portsmouth,Arsenal,Portsmouth,Richard Hughes,87,87.2000,37.4000,Left Foot,Open Play,From Goal Kick,None,Off T,0,0,0.0076,0.0212
+2004-05-04,Portsmouth,Arsenal,Portsmouth,Richard Hughes,88,106.9000,33.1000,Head,Open Play,From Keeper,None,Off T,0,0,0.0402,0.0372
+2004-05-09,Fulham,Arsenal,Arsenal,Reyes,3,108.0000,46.2000,Right Foot,Open Play,From Throw In,Cut Back,Blocked,0,0,0.0504,0.0429
+2004-05-09,Fulham,Arsenal,Arsenal,Reyes,8,114.0000,45.4000,Right Foot,Open Play,From Goal Kick,None,Goal,1,0,0.9052,0.8887
+2004-05-09,Fulham,Arsenal,Fulham,Steed Malbranque,10,93.9000,41.9000,Right Foot,Free Kick,From Free Kick,None,Off T,0,0,0.0877,0.0627
+2004-05-09,Fulham,Arsenal,Fulham,Luís Boa Morte Pereira,17,108.3000,37.0000,Left Foot,Open Play,From Keeper,Pass,Saved,0,0,0.2619,0.5223
+2004-05-09,Fulham,Arsenal,Fulham,Steed Malbranque,17,117.4000,30.9000,Left Foot,Open Play,From Keeper,Pass,Blocked,0,0,0.0412,0.0622
+2004-05-09,Fulham,Arsenal,Fulham,Steed Malbranque,20,99.5000,47.3000,Right Foot,Open Play,From Throw In,Pass,Off T,0,0,0.0459,0.0333
+2004-05-09,Fulham,Arsenal,Arsenal,Cole,33,115.4000,28.1000,Head,Open Play,Regular Play,Cross,Saved,0,0,0.0287,0.0414
+2004-05-09,Fulham,Arsenal,Fulham,Junichi Inamoto,34,104.2000,60.2000,Right Foot,Open Play,From Throw In,Pass,Saved,0,0,0.0375,0.0123
+2004-05-09,Fulham,Arsenal,Arsenal,Henry,35,100.5000,18.1000,Right Foot,Open Play,Regular Play,Pass,Saved,0,0,0.0147,0.0086
+2004-05-09,Fulham,Arsenal,Arsenal,Ljungberg,38,99.2000,52.8000,Left Foot,Open Play,From Goal Kick,Pass,Off T,0,0,0.0362,0.0305
+2004-05-09,Fulham,Arsenal,Fulham,Luís Boa Morte Pereira,52,97.0000,58.2000,Left Foot,Free Kick,From Free Kick,None,Off T,0,0,0.0466,0.0124
+2004-05-09,Fulham,Arsenal,Fulham,Steed Malbranque,55,108.6000,37.8000,Right Foot,Open Play,From Free Kick,Pass,Off T,0,0,0.2911,0.1194
+2004-05-09,Fulham,Arsenal,Fulham,Sylvain Legwinski,69,92.2000,51.4000,Right Foot,Open Play,From Free Kick,None,Wayward,0,0,0.0152,0.0177
+2004-05-09,Fulham,Arsenal,Fulham,Collins John,69,106.2000,41.3000,Right Foot,Open Play,From Free Kick,None,Blocked,0,0,0.2139,0.2393
+2004-05-09,Fulham,Arsenal,Arsenal,Reyes,69,102.3000,54.3000,Left Foot,Open Play,Regular Play,Pass,Off T,0,0,0.0214,0.0339
+2004-05-09,Fulham,Arsenal,Fulham,Brian McBride,71,89.3000,35.9000,Right Foot,Open Play,Regular Play,Pass,Off T,0,0,0.0129,0.0264
+2004-05-09,Fulham,Arsenal,Fulham,Sylvain Legwinski,72,98.8000,42.5000,Right Foot,Open Play,Regular Play,None,Blocked,0,0,0.0247,0.0536
+2004-05-09,Fulham,Arsenal,Fulham,Moritz Volz,76,112.1000,54.8000,Right Foot,Open Play,From Throw In,Pass,Off T,0,0,0.0370,0.0547
+2004-05-09,Fulham,Arsenal,Fulham,Sylvain Legwinski,80,94.5000,51.2000,Right Foot,Open Play,Regular Play,Pass,Off T,0,0,0.0269,0.0257
+2004-05-09,Fulham,Arsenal,Fulham,Collins John,82,94.7000,45.5000,Right Foot,Open Play,From Free Kick,Free Kick,Blocked,0,0,0.0188,0.0205
+2004-05-09,Fulham,Arsenal,Fulham,Carlos Manuel Bocanegra,83,102.2000,22.6000,Head,Open Play,From Corner,Pass,Wayward,0,0,0.0067,0.0111
+2004-05-09,Fulham,Arsenal,Arsenal,Clichy,83,101.9000,30.2000,Left Foot,Open Play,Regular Play,Pass,Saved,0,0,0.0821,0.0949
+2004-05-09,Fulham,Arsenal,Fulham,Steed Malbranque,85,101.5000,50.4000,Right Foot,Free Kick,From Free Kick,None,Blocked,0,0,0.0975,0.0763
+2004-05-09,Fulham,Arsenal,Fulham,Steed Malbranque,85,105.1000,49.2000,Right Foot,Open Play,From Free Kick,None,Off T,0,0,0.0544,0.0545
+2004-05-09,Fulham,Arsenal,Arsenal,Henry,89,93.9000,29.7000,Right Foot,Free Kick,From Free Kick,None,Saved,0,0,0.0581,0.0512
+2004-05-09,Fulham,Arsenal,Arsenal,Henry,93,58.0000,77.7000,Right Foot,Open Play,From Keeper,Pass,Wayward,0,0,0.0489,0.0065
+2004-05-15,Arsenal,Leicester City,Arsenal,Gilberto Silva,3,84.0000,41.3000,Right Foot,Open Play,From Throw In,Pass,Off T,0,0,0.0094,0.0113
+2004-05-15,Arsenal,Leicester City,Arsenal,Henry,7,87.2000,31.6000,Right Foot,Open Play,From Throw In,Pass,Off T,0,0,0.0097,0.0162
+2004-05-15,Arsenal,Leicester City,Arsenal,Ljungberg,8,106.4000,53.0000,Right Foot,Open Play,Regular Play,Pass,Off T,0,0,0.0575,0.0927
+2004-05-15,Arsenal,Leicester City,Arsenal,Henry,19,84.9000,24.1000,Right Foot,Free Kick,From Free Kick,None,Saved,0,0,0.0399,0.0068
+2004-05-15,Arsenal,Leicester City,Leicester City,Paul Dickov,25,117.4000,31.8000,Head,Open Play,From Counter,Pass,Goal,1,0,0.0506,0.1028
+2004-05-15,Arsenal,Leicester City,Arsenal,Bergkamp,31,103.5000,48.5000,Right Foot,Open Play,From Free Kick,Pass,Saved,0,0,0.0670,0.0632
+2004-05-15,Arsenal,Leicester City,Arsenal,Bergkamp,32,99.9000,44.0000,Right Foot,Open Play,From Free Kick,Pass,Off T,0,0,0.0590,0.0772
+2004-05-15,Arsenal,Leicester City,Arsenal,Pires,33,95.1000,24.4000,Right Foot,Open Play,Regular Play,None,Off T,0,0,0.0319,0.0242
+2004-05-15,Arsenal,Leicester City,Arsenal,Henry,38,98.6000,51.7000,Right Foot,Open Play,Regular Play,None,Blocked,0,0,0.0330,0.0377
+2004-05-15,Arsenal,Leicester City,Arsenal,Ljungberg,38,100.8000,35.1000,Right Foot,Open Play,From Corner,Pass,Blocked,0,0,0.0857,0.0543
+2004-05-15,Arsenal,Leicester City,Arsenal,Henry,39,97.8000,30.0000,Right Foot,Open Play,From Throw In,Pass,Off T,0,0,0.0364,0.0343
+2004-05-15,Arsenal,Leicester City,Arsenal,Pires,40,95.1000,39.3000,Right Foot,Open Play,Regular Play,Pass,Saved,0,0,0.0618,0.0479
+2004-05-15,Arsenal,Leicester City,Arsenal,Cole,41,103.0000,38.4000,Right Foot,Open Play,From Free Kick,None,Saved,0,0,0.1013,0.1040
+2004-05-15,Arsenal,Leicester City,Arsenal,Gilberto Silva,46,88.5000,29.5000,Right Foot,Open Play,From Throw In,Pass,Blocked,0,0,0.0370,0.0170
+2004-05-15,Arsenal,Leicester City,Arsenal,Henry,46,108.3000,40.1000,Right Foot,Penalty,Other,None,Goal,1,1,0.7405,0.7835
+2004-05-15,Arsenal,Leicester City,Leicester City,Marcus Bent,53,85.8000,53.9000,Right Foot,Free Kick,From Free Kick,None,Blocked,0,0,0.0355,0.0075
+2004-05-15,Arsenal,Leicester City,Arsenal,Gilberto Silva,54,88.1000,47.1000,Right Foot,Open Play,From Free Kick,Pass,Blocked,0,0,0.0076,0.0191
+2004-05-15,Arsenal,Leicester City,Arsenal,Touré,56,106.7000,38.9000,Head,Open Play,From Corner,Corner,Off T,0,0,0.0318,0.0414
+2004-05-15,Arsenal,Leicester City,Arsenal,Ljungberg,58,106.3000,59.7000,Right Foot,Open Play,Regular Play,None,Blocked,0,0,0.0191,0.0094
+2004-05-15,Arsenal,Leicester City,Arsenal,Vieira,65,110.5000,40.1000,Right Foot,Open Play,From Throw In,Through Ball,Goal,1,0,0.6794,0.6341
+2004-05-15,Arsenal,Leicester City,Arsenal,Henry,72,98.1000,34.2000,Right Foot,Open Play,From Free Kick,Pass,Saved,0,0,0.0450,0.0557
+2004-05-15,Arsenal,Leicester City,Arsenal,Vieira,79,94.8000,59.5000,Right Foot,Open Play,From Goal Kick,None,Blocked,0,0,0.0083,0.0089
+2004-05-15,Arsenal,Leicester City,Arsenal,Ljungberg,83,102.5000,36.1000,Left Foot,Open Play,From Throw In,Pass,Saved,0,0,0.1254,0.1512
+2004-05-15,Arsenal,Leicester City,Arsenal,Touré,84,114.3000,34.2000,Right Foot,Open Play,From Corner,None,Saved,0,0,0.3314,0.1440
+2004-05-15,Arsenal,Leicester City,Arsenal,Edu,84,107.8000,39.3000,Left Foot,Open Play,From Corner,None,Blocked,0,0,0.1228,0.1019

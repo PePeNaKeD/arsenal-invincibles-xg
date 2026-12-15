@@ -39,3 +39,7 @@ lint:  ## ruff lint + format check
 	$(PY) -m ruff format --check .
 
 all: data features train explain arsenal eda  ## full pipeline from scratch
+
+.PHONY: app
+app:  ## launch the Streamlit app (xG calculator + Invincibles shot explorer)
+	$(PY) -m streamlit run app.py
